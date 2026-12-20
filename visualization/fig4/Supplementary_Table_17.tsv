@@ -1,0 +1,11 @@
+figure	metric	module	analysis	n_samples	n_groups	statistic_name	statistic	df	rho	p	log10_p	method
+Figure 4C	PD	Geography	Group comparison	127759	7	H	14139.851093499259	6		9.295443630554e-3064	-3063.0317298784362	Kruskal-Wallis, tie corrected
+Figure 4D	PD	Disease	Group comparison	41107	6	H	598.40427255481541	5		4.473521346895e-127	-126.3493504859352	Kruskal-Wallis, tie corrected
+Figure 4E	PD	Sex	Group comparison	52892	2	W	357384586			4.108007554381e-7	-6.3863687664323781	Wilcoxon rank-sum, two-sided, ties and continuity corrected; exact=FALSE
+Figure 4F	PD	Age	Group comparison	99477	6	H	18375.692316393943	5		3.893751147982e-3985	-3984.4096318079555	Kruskal-Wallis, tie corrected
+Figure 4F	PD	Age	Age trend	99477	6	t	137.0057384113417	99475	0.39842475461296267	9.158740509272e-3737	-3736.0381642454895	Spearman rank correlation, average ties, two-sided t approximation; exact=FALSE
+Figure S21A	Shannon	Geography	Group comparison	125494	7	H	9588.1395387212342	6		1.053205678473e-2075	-2074.9774868080135	Kruskal-Wallis, tie corrected
+Figure S21B	Shannon	Disease	Group comparison	39794	6	H	322.93940188191056	5		1.167154680177e-67	-66.932871584146937	Kruskal-Wallis, tie corrected
+Figure S21C	Shannon	Sex	Group comparison	51671	2	W	351301391.5			4.449033387692e-27	-26.351734335084522	Wilcoxon rank-sum, two-sided, ties and continuity corrected; exact=FALSE
+Figure S21D	Shannon	Age	Group comparison	97897	6	H	22667.346024754839	5		6.402186541505e-4917	-4916.1936716759019	Kruskal-Wallis, tie corrected
+Figure S21D	Shannon	Age	Age trend	97897	6	t	155.98174244139548	97895	0.44616264325650012	1.541451408756e-4721	-4720.8120701610069	Spearman rank correlation, average ties, two-sided t approximation; exact=FALSE

@@ -1,0 +1,49 @@
+figure	group	category	label	n_genomes	n_with_function	proportion_pct	annotation_stage
+S23	Adult Clade	integration and excision	Integration & excision	31	17	54.838709677419352	PHROGs_only
+S23	Adult Clade	transcription regulation	Transcription regulation	31	27	87.096774193548384	PHROGs_only
+S23	Adult Clade	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	31	31	100	PHROGs_only
+S23	Adult Clade	head and packaging	Head & packaging	31	31	100	PHROGs_only
+S23	Adult Clade	connector	Connector	31	2	6.4516129032258061	PHROGs_only
+S23	Adult Clade	tail	Tail	31	27	87.096774193548384	PHROGs_only
+S23	Adult Clade	lysis	Lysis	31	15	48.387096774193552	PHROGs_only
+S23	Adult Clade	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	31	18	58.064516129032256	PHROGs_only
+S23	Other vOTUs	integration and excision	Integration & excision	351	237	67.521367521367523	PHROGs_only
+S23	Other vOTUs	transcription regulation	Transcription regulation	351	293	83.475783475783473	PHROGs_only
+S23	Other vOTUs	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	351	332	94.586894586894587	PHROGs_only
+S23	Other vOTUs	head and packaging	Head & packaging	351	304	86.609686609686605	PHROGs_only
+S23	Other vOTUs	connector	Connector	351	266	75.78347578347578	PHROGs_only
+S23	Other vOTUs	tail	Tail	351	325	92.592592592592595	PHROGs_only
+S23	Other vOTUs	lysis	Lysis	351	291	82.90598290598291	PHROGs_only
+S23	Other vOTUs	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	351	132	37.606837606837608	PHROGs_only
+S24	Adult Clade	integration and excision	Integration & excision	127	77	60.629921259842519	PHROGs_only
+S24	Adult Clade	transcription regulation	Transcription regulation	127	116	91.338582677165348	PHROGs_only
+S24	Adult Clade	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	127	127	100	PHROGs_only
+S24	Adult Clade	head and packaging	Head & packaging	127	127	100	PHROGs_only
+S24	Adult Clade	connector	Connector	127	11	8.6614173228346463	PHROGs_only
+S24	Adult Clade	tail	Tail	127	113	88.976377952755911	PHROGs_only
+S24	Adult Clade	lysis	Lysis	127	76	59.84251968503937	PHROGs_only
+S24	Adult Clade	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	127	74	58.267716535433074	PHROGs_only
+S24	Other vOTUs	integration and excision	Integration & excision	2007	1606	80.019930244145485	PHROGs_only
+S24	Other vOTUs	transcription regulation	Transcription regulation	2007	1844	91.878425510712503	PHROGs_only
+S24	Other vOTUs	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	2007	1948	97.060288988540108	PHROGs_only
+S24	Other vOTUs	head and packaging	Head & packaging	2007	1938	96.562032884902834	PHROGs_only
+S24	Other vOTUs	connector	Connector	2007	1690	84.205281514698555	PHROGs_only
+S24	Other vOTUs	tail	Tail	2007	1873	93.323368211260586	PHROGs_only
+S24	Other vOTUs	lysis	Lysis	2007	1664	82.90981564524165	PHROGs_only
+S24	Other vOTUs	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	2007	940	46.836073741903341	PHROGs_only
+S25	Infant Clade	integration and excision	Integration & excision	113	82	72.56637168141593	PHROGs_only
+S25	Infant Clade	transcription regulation	Transcription regulation	113	93	82.30088495575221	PHROGs_only
+S25	Infant Clade	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	113	94	83.185840707964601	PHROGs_only
+S25	Infant Clade	head and packaging	Head & packaging	113	111	98.230088495575217	PHROGs_only
+S25	Infant Clade	connector	Connector	113	113	100	PHROGs_only
+S25	Infant Clade	tail	Tail	113	112	99.115044247787608	PHROGs_only
+S25	Infant Clade	lysis	Lysis	113	101	89.380530973451329	PHROGs_only
+S25	Infant Clade	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	113	33	29.20353982300885	PHROGs_only
+S25	Adult Clade	integration and excision	Integration & excision	127	77	60.629921259842519	PHROGs_only
+S25	Adult Clade	transcription regulation	Transcription regulation	127	116	91.338582677165348	PHROGs_only
+S25	Adult Clade	DNA, RNA and nucleotide metabolism	DNA, RNA & nucleotide metabolism	127	127	100	PHROGs_only
+S25	Adult Clade	head and packaging	Head & packaging	127	127	100	PHROGs_only
+S25	Adult Clade	connector	Connector	127	11	8.6614173228346463	PHROGs_only
+S25	Adult Clade	tail	Tail	127	113	88.976377952755911	PHROGs_only
+S25	Adult Clade	lysis	Lysis	127	76	59.84251968503937	PHROGs_only
+S25	Adult Clade	moron, auxiliary metabolic gene and host takeover	Moron, AMG & host takeover	127	74	58.267716535433074	PHROGs_only

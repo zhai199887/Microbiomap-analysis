@@ -87,9 +87,10 @@ publish <- function(tmp, path) {
   }
 }
 
+source(file.path(root, "pipeline/runtime/model_inputs.R"), local = TRUE)
 # Cache validation
 cached <- function(filename, calculate, sources=inputs, dependencies=NULL, model=FALSE) {
-  hashes <- setNames(unname(tools::md5sum(sources)), names(sources))
+  hashes <- setNames(unname(model_input_keys(sources)), names(sources))
   if (anyNA(hashes)) stop("Missing input: ", paste(sources[is.na(hashes)], collapse=", "))
   key <- digest(list(hashes, deparse(body(calculate)), levels_age, getRversion(),
                      packageVersion("Matrix"), packageVersion("dplyr")))

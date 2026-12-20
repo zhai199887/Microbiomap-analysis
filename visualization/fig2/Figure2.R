@@ -45,7 +45,8 @@ stopifnot(inherits(profiles, "dgCMatrix"), !anyDuplicated(paired$sample_key),
           all(is.na(specimens$shannon) == (specimens$richness == 0)))
 
 # Intermediate results are invalidated when inputs or analysis definitions change.
-signature <- tools::md5sum(c(file.path(matrices, "samples.csv"),
+source(file.path(root, "pipeline/runtime/model_inputs.R"), local = TRUE)
+signature <- model_input_keys(c(file.path(matrices, "samples.csv"),
   file.path(fig1, c("viral_profiles.rds", "specimen_diversity.rds"))))
 original_cache_names <- function(hashes) {
   # Archived cache keys include the original absolute path labels.

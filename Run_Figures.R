@@ -1,6 +1,7 @@
 # Reproduce Figures 1–7 from the supplied matrices and saved statistical results.
 run_figures <- function(root) {
   root <- normalizePath(root, winslash = "/", mustWork = TRUE)
+  runtime <- file.path(root, "pipeline", "runtime")
   figures <- file.path(root, "visualization", paste0("fig", 1:7))
   scripts <- file.path(figures, paste0("Figure", 1:7, ".R"))
   matrices <- file.path(root, "tables", "matrices")
@@ -20,7 +21,7 @@ run_figures <- function(root) {
   }
   python <- normalizePath(python, winslash = "/")
   # Reuse a matching Python installation, or keep the pinned packages in this checkout.
-  pins <- file.path(root, "requirements.txt")
+  pins <- file.path(runtime, "requirements.txt")
   check_python <- function(executable) {
     if (!file.exists(executable)) return(FALSE)
     check <- paste0("from importlib.metadata import version, distributions; import sys; ",
@@ -44,7 +45,7 @@ run_figures <- function(root) {
   }
   imports <- "import numpy,pandas,scipy,Bio,numba,statsmodels,matplotlib,fitz,reportlab"
   if (system2(python, c("-B", "-c", shQuote(imports))) != 0L) {
-    stop("Check the Python environment described in README.md.")
+    stop("Check pipeline/runtime/requirements.txt.")
   }
 
   libraries <- .libPaths()
@@ -52,7 +53,7 @@ run_figures <- function(root) {
   local_lib <- file.path(root, "renv-library")
   extra_lib <- Sys.getenv("MICROBIOMAP_R_LIB", "E:/tools/figure5-R-4.5")
   .libPaths(c(local_lib, extra_lib, libraries))
-  pins_r <- readLines(file.path(root, "R-packages.txt"), warn = FALSE)
+  pins_r <- readLines(file.path(runtime, "R-packages.txt"), warn = FALSE)
   specs <- strsplit(pins_r, "@", fixed = TRUE)
   packages <- vapply(specs, "[", "", 1L)
   expected <- vapply(specs, "[", "", 2L)
@@ -73,9 +74,9 @@ run_figures <- function(root) {
     if (length(missing)) stop("Required R packages: ", paste(pins_r[missing], collapse = ", "))
   }
 
-  fetch <- file.path(root, "download_data.py")
-  if (system2(python, c("-B", shQuote(fetch))) != 0L) {
-    stop("The distribution files could not be verified.", call. = FALSE)
+  unpack <- file.path(runtime, "unpack.py")
+  if (system2(python, c("-B", shQuote(unpack))) != 0L) {
+    stop("Check the compressed input files.", call. = FALSE)
   }
   missing <- required[!file.exists(required)]
   if (length(missing)) {

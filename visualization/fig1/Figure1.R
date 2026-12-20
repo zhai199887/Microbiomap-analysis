@@ -23,6 +23,7 @@ matrices <- normalizePath(file.path(output, "../../tables/matrices"), winslash =
 
 
 
+source(file.path(dirname(dirname(matrices)), "pipeline/runtime/model_inputs.R"), local = TRUE)
 inputs <- file.path(matrices, c("viruses_filtered.csv", "samples.csv", "votu_taxonomy_7033.csv"))
 names(inputs) <- c("abundance", "metadata", "taxonomy")
 flow_file <- file.path(matrices, "screening_flow.tsv")
@@ -32,7 +33,7 @@ dir.create(cache, showWarnings = FALSE)
 output <- Sys.getenv("FIGURE1_OUTPUT",output)
 dir.create(output,recursive=TRUE,showWarnings=FALSE)
 rebuild <- "--rebuild" %in% commandArgs(trailingOnly = TRUE)
-input_md5 <- unname(tools::md5sum(inputs))
+input_md5 <- unname(model_input_keys(inputs))
 if (anyNA(input_md5)) stop("Cannot read a figure input.")
 names(input_md5) <- names(inputs)
 

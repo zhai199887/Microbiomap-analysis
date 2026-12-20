@@ -49,7 +49,8 @@ inputs <- c(profiles = file.path(fig1, "viral_profiles.rds"),
             metadata = file.path(matrices, "samples.csv"),
             taxonomy = file.path(matrices, "votu_taxonomy_7033.csv"))
 if (!all(file.exists(inputs))) stop("Missing input: ", paste(inputs[!file.exists(inputs)], collapse = "; "))
-signature <- tools::md5sum(inputs)
+source(file.path(root, "pipeline/runtime/model_inputs.R"), local = TRUE)
+signature <- model_input_keys(inputs)
 if (anyNA(signature)) stop("Cannot read an input file.")
 
 # Save complete results only. A change to inputs or calculation invalidates the cache.

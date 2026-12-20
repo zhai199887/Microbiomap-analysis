@@ -74,6 +74,7 @@ pdf_files <- c("Figure4.pdf", supplement_pdfs)
 layout_only <- identical(Sys.getenv("FIGURE4_SUPPLEMENT_LAYOUT_ONLY"), "1")
 ALLOW_MISSING_MODELS <- FALSE
 
+source(file.path(root, "pipeline/runtime/model_inputs.R"), local = TRUE)
 figure4_run <- function() {
   needed <- c("Matrix","ape","mgcv","ggplot2","ggpubr","gtable","digest","agricolae")
   missing <- needed[!vapply(needed,requireNamespace,logical(1),quietly=TRUE)]
@@ -85,7 +86,7 @@ figure4_run <- function() {
   expected_age <- c("neonate","infant","child","adolescent","adult","elderly")
   age <- reference$groups[reference$groups$module=="Age",]
   stopifnot(identical(as.character(age$group_id[order(age$order)]),expected_age))
-  signature <- setNames(unname(tools::md5sum(inputs)), names(inputs))
+  signature <- setNames(unname(model_input_keys(inputs)), names(inputs))
   if (anyNA(signature)) stop("Cannot read a Figure 4 input.")
   work <- tempfile("figure4-run-")
   if (!dir.create(work)) stop("Could not create the temporary working directory")
@@ -139,7 +140,7 @@ figure4_run <- function() {
   fig4_s22_run(raw, stats, signature, stage, python)
   session_file <- file.path(stage,"sessionInfo.txt")
   cat("\nFigure 4 inputs (MD5)\n",
-      paste(names(inputs), signature, normalizePath(inputs,winslash="/"), sep="\t",collapse="\n"),
+      paste(names(inputs), unname(tools::md5sum(inputs)), normalizePath(inputs,winslash="/"), sep="\t",collapse="\n"),
       "\n", file=session_file, append=TRUE, sep="")
   dir.create(output,recursive=TRUE,showWarnings=FALSE)
   cat("\nFunctional analysis:\n",readLines(file.path(stage,"GH_session.txt"),warn=FALSE),sep="\n",file=session_file,append=TRUE)

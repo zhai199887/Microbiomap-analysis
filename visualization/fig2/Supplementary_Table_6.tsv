@@ -1,0 +1,50 @@
+"base"	"addition"	"mean_gain"	"relative_gain"
+"Australia/New Zealand"	"Australia/New Zealand"	0	0
+"Australia/New Zealand"	"Central and Southern Asia"	605.541	0.16861050275776
+"Australia/New Zealand"	"Eastern and South-Eastern Asia"	1764.894	0.491441141996757
+"Australia/New Zealand"	"Europe and Northern America"	1629.799	0.453835228917357
+"Australia/New Zealand"	"Latin America and the Caribbean"	825.806	0.229953706349373
+"Australia/New Zealand"	"Northern Africa and Western Asia"	1183.917	0.32967686217665
+"Australia/New Zealand"	"Sub-Saharan Africa"	657.267	0.183022533528757
+"Central and Southern Asia"	"Australia/New Zealand"	2633.914	1.6886486358273
+"Central and Southern Asia"	"Central and Southern Asia"	0	0
+"Central and Southern Asia"	"Eastern and South-Eastern Asia"	2817.251	1.80601193559418
+"Central and Southern Asia"	"Europe and Northern America"	3318.29	2.127418591895
+"Central and Southern Asia"	"Latin America and the Caribbean"	1627.463	1.04349563105577
+"Central and Southern Asia"	"Northern Africa and Western Asia"	2431.485	1.55907915189127
+"Central and Southern Asia"	"Sub-Saharan Africa"	916.512	0.587745265370059
+"Eastern and South-Eastern Asia"	"Australia/New Zealand"	1440	0.367714183007635
+"Eastern and South-Eastern Asia"	"Central and Southern Asia"	463.984	0.118495427749913
+"Eastern and South-Eastern Asia"	"Eastern and South-Eastern Asia"	0	0
+"Eastern and South-Eastern Asia"	"Europe and Northern America"	2080.215	0.531190462565055
+"Eastern and South-Eastern Asia"	"Latin America and the Caribbean"	1001.188	0.255663735789327
+"Eastern and South-Eastern Asia"	"Northern Africa and Western Asia"	1401.432	0.357864902327665
+"Eastern and South-Eastern Asia"	"Sub-Saharan Africa"	594.353	0.151787378140994
+"Europe and Northern America"	"Australia/New Zealand"	821.643	0.186806636150806
+"Europe and Northern America"	"Central and Southern Asia"	481.761	0.109521214638709
+"Europe and Northern America"	"Eastern and South-Eastern Asia"	1596.953	0.3630286524709
+"Europe and Northern America"	"Europe and Northern America"	0	0
+"Europe and Northern America"	"Latin America and the Caribbean"	579.225	0.131684272967394
+"Europe and Northern America"	"Northern Africa and Western Asia"	810.334	0.184238400793662
+"Europe and Northern America"	"Sub-Saharan Africa"	539.799	0.122717349455244
+"Latin America and the Caribbean"	"Australia/New Zealand"	1880.237	0.741232478181323
+"Latin America and the Caribbean"	"Central and Southern Asia"	653.521	0.257633397090074
+"Latin America and the Caribbean"	"Eastern and South-Eastern Asia"	2380.513	0.938404368897326
+"Latin America and the Caribbean"	"Europe and Northern America"	2441.812	0.962612787805036
+"Latin America and the Caribbean"	"Latin America and the Caribbean"	0	0
+"Latin America and the Caribbean"	"Northern Africa and Western Asia"	1758.773	0.69336306833517
+"Latin America and the Caribbean"	"Sub-Saharan Africa"	693.092	0.27325735642695
+"Northern Africa and Western Asia"	"Australia/New Zealand"	1328.897	0.385669568942662
+"Northern Africa and Western Asia"	"Central and Southern Asia"	548.092	0.159073890559107
+"Northern Africa and Western Asia"	"Eastern and South-Eastern Asia"	1871.306	0.543054208595816
+"Northern Africa and Western Asia"	"Europe and Northern America"	1763.47	0.511794651649746
+"Northern Africa and Western Asia"	"Latin America and the Caribbean"	849.322	0.246495913657933
+"Northern Africa and Western Asia"	"Northern Africa and Western Asia"	0	0
+"Northern Africa and Western Asia"	"Sub-Saharan Africa"	620.441	0.180066038488409
+"Sub-Saharan Africa"	"Australia/New Zealand"	2430.865	1.33785676754795
+"Sub-Saharan Africa"	"Central and Southern Asia"	661.737	0.364255863086634
+"Sub-Saharan Africa"	"Eastern and South-Eastern Asia"	2692.845	1.48195050628999
+"Sub-Saharan Africa"	"Europe and Northern America"	3121.553	1.7179508145523
+"Sub-Saharan Africa"	"Latin America and the Caribbean"	1412.259	0.777340485155403
+"Sub-Saharan Africa"	"Northern Africa and Western Asia"	2249.059	1.23782512032229
+"Sub-Saharan Africa"	"Sub-Saharan Africa"	0	0

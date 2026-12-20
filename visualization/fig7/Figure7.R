@@ -103,7 +103,8 @@ x.to_csv(sys.stdout,sep='\t',index=False,lineterminator='\n')
   m
 }
 bmi <- read_bmi()
-fingerprint <- tools::md5sum(c(input,bmi_file))
+source(file.path(dirname(root), "pipeline/runtime/model_inputs.R"), local = TRUE)
+fingerprint <- model_input_keys(c(input,bmi_file))
 # Keep the path labels used when the archived results were produced.
 names(fingerprint) <- sub(paste0(root, "/"), "D:/Virus/visualization/", names(fingerprint), fixed=TRUE)
 cohort <- function() {

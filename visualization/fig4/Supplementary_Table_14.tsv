@@ -1,0 +1,232 @@
+module	group	family	n_samples	mean_relative_abundance_pct	composition_pct
+Geography	Australia/New Zealand	Peduoviridae	2598	0.54861426067278152	0.7355508858301395
+Geography	Australia/New Zealand	Winoviridae	2598	1.5768877744151557	2.1142016941072388
+Geography	Australia/New Zealand	Quimbyviridae	2598	0.43840641689893223	0.58779045938064478
+Geography	Australia/New Zealand	Flandersviridae	2598	0.034249167611697613	0.045919341478355698
+Geography	Australia/New Zealand	Autographiviridae	2598	0.12486911450094799	0.1674174267204831
+Geography	Australia/New Zealand	Orlajensenviridae	2598	0.13977165001721109	0.18739790113735288
+Geography	Australia/New Zealand	Delta-crassviridae	2598	0.012188966716404112	0.016342275271172043
+Geography	Australia/New Zealand	Gratiaviridae	2598	0.067384653610596687	0.090345521813174706
+Geography	Australia/New Zealand	Zeta-crassviridae	2598	0	0
+Geography	Australia/New Zealand	Epsilon-crassviridae	2598	0	0
+Geography	Australia/New Zealand	Unclassified	2598	71.643121839889972	96.055034494261278
+Geography	Central and Southern Asia	Peduoviridae	4328	2.244903498112373	3.6860337612214891
+Geography	Central and Southern Asia	Winoviridae	4328	0.25279751301358033	0.41508250510741629
+Geography	Central and Southern Asia	Quimbyviridae	4328	0.044187081866626739	0.072553263740377932
+Geography	Central and Southern Asia	Flandersviridae	4328	0.055667541611467135	0.091403678579772357
+Geography	Central and Southern Asia	Autographiviridae	4328	0.13219373009762861	0.21705634677454139
+Geography	Central and Southern Asia	Orlajensenviridae	4328	0.53448617456997161	0.87760301769213012
+Geography	Central and Southern Asia	Delta-crassviridae	4328	0.0018980170042396398	0.0031164612478364875
+Geography	Central and Southern Asia	Gratiaviridae	4328	0.00016522697730787146	0.00027129549984375532
+Geography	Central and Southern Asia	Zeta-crassviridae	4328	0	0
+Geography	Central and Southern Asia	Epsilon-crassviridae	4328	0	0
+Geography	Central and Southern Asia	Unclassified	4328	57.636656629950821	94.63687967013648
+Geography	Eastern and South-Eastern Asia	Peduoviridae	28851	0.53302537898713065	0.78364185395088626
+Geography	Eastern and South-Eastern Asia	Winoviridae	28851	1.3706871570813455	2.0151532503067346
+Geography	Eastern and South-Eastern Asia	Quimbyviridae	28851	0.15896830403145845	0.23371160436555491
+Geography	Eastern and South-Eastern Asia	Flandersviridae	28851	0.73287703796986559	1.0774592418921309
+Geography	Eastern and South-Eastern Asia	Autographiviridae	28851	0.121475550863942	0.1785906068292914
+Geography	Eastern and South-Eastern Asia	Orlajensenviridae	28851	0.053904837012027945	0.079249671926120091
+Geography	Eastern and South-Eastern Asia	Delta-crassviridae	28851	0.0064582610847495042	0.0094947893463702311
+Geography	Eastern and South-Eastern Asia	Gratiaviridae	28851	0.069497740346413053	0.10217400566169917
+Geography	Eastern and South-Eastern Asia	Zeta-crassviridae	28851	0	0
+Geography	Eastern and South-Eastern Asia	Epsilon-crassviridae	28851	0.00041678094127045178	0.00061274191133112599
+Geography	Eastern and South-Eastern Asia	Unclassified	28851	64.971692313967509	95.519912233810018
+Geography	Latin America and the Caribbean	Peduoviridae	3317	0.7713967892025736	1.1410165850558744
+Geography	Latin America and the Caribbean	Winoviridae	3317	1.7699768662009907	2.6180728099585084
+Geography	Latin America and the Caribbean	Quimbyviridae	3317	0.064926236621898656	0.096036065780660249
+Geography	Latin America and the Caribbean	Flandersviridae	3317	0.095808266373271986	0.14171542123005465
+Geography	Latin America and the Caribbean	Autographiviridae	3317	0.023731095102287693	0.035102003887311689
+Geography	Latin America and the Caribbean	Orlajensenviridae	3317	0.34829274204297883	0.51517947791362217
+Geography	Latin America and the Caribbean	Delta-crassviridae	3317	0	0
+Geography	Latin America and the Caribbean	Gratiaviridae	3317	0.063616947709623423	0.094099422558330884
+Geography	Latin America and the Caribbean	Zeta-crassviridae	3317	0	0
+Geography	Latin America and the Caribbean	Epsilon-crassviridae	3317	0	0
+Geography	Latin America and the Caribbean	Unclassified	3317	64.468348926463136	95.358778213615764
+Geography	Northern Africa and Western Asia	Peduoviridae	2267	0.43010006112688753	0.74986433714873935
+Geography	Northern Africa and Western Asia	Winoviridae	2267	1.3059839664844137	2.276937135951258
+Geography	Northern Africa and Western Asia	Quimbyviridae	2267	0.11442461260912998	0.19949528968407435
+Geography	Northern Africa and Western Asia	Flandersviridae	2267	0.28562074628887824	0.49796973064984462
+Geography	Northern Africa and Western Asia	Autographiviridae	2267	0.038419349093188684	0.066982784578007007
+Geography	Northern Africa and Western Asia	Orlajensenviridae	2267	0.17577158202866719	0.30645157432011361
+Geography	Northern Africa and Western Asia	Delta-crassviridae	2267	0.17491120206017485	0.30495153209022136
+Geography	Northern Africa and Western Asia	Gratiaviridae	2267	0.13203191723038171	0.23019300633679465
+Geography	Northern Africa and Western Asia	Zeta-crassviridae	2267	0.13274044271419705	0.23142829561083508
+Geography	Northern Africa and Western Asia	Epsilon-crassviridae	2267	0.0013232830552059717	0.0023070974890176607
+Geography	Northern Africa and Western Asia	Unclassified	2267	54.56572261544428	95.133419216141078
+Geography	Sub-Saharan Africa	Peduoviridae	5948	1.606180470521648	3.5524266044637134
+Geography	Sub-Saharan Africa	Winoviridae	5948	2.1855456229717842	4.8338219513979226
+Geography	Sub-Saharan Africa	Quimbyviridae	5948	0.012427225973054203	0.027485583953104846
+Geography	Sub-Saharan Africa	Flandersviridae	5948	0.013207124548558784	0.029210503723487827
+Geography	Sub-Saharan Africa	Autographiviridae	5948	0.087972641217717931	0.19457113124110179
+Geography	Sub-Saharan Africa	Orlajensenviridae	5948	0.18417555556638582	0.40734534847969045
+Geography	Sub-Saharan Africa	Delta-crassviridae	5948	0.0026238898646178785	0.0058033180787112624
+Geography	Sub-Saharan Africa	Gratiaviridae	5948	0.0037011736028219533	0.0081859715117401002
+Geography	Sub-Saharan Africa	Zeta-crassviridae	5948	0	0
+Geography	Sub-Saharan Africa	Epsilon-crassviridae	5948	0	0
+Geography	Sub-Saharan Africa	Unclassified	5948	41.117780800912662	90.94114958715079
+Geography	Europe and Northern America	Peduoviridae	87610	0.70382790627677816	1.0228696892324842
+Geography	Europe and Northern America	Winoviridae	87610	1.2009704343398795	1.7453645187912676
+Geography	Europe and Northern America	Quimbyviridae	87610	0.074672314836590231	0.10852091369212782
+Geography	Europe and Northern America	Flandersviridae	87610	0.3839730474852876	0.5580261712448733
+Geography	Europe and Northern America	Autographiviridae	87610	0.060739277808832044	0.088272098424147696
+Geography	Europe and Northern America	Orlajensenviridae	87610	0.10983144895688977	0.15961751311734529
+Geography	Europe and Northern America	Delta-crassviridae	87610	0.052907816035435949	0.07689067293795844
+Geography	Europe and Northern America	Gratiaviridae	87610	0.1227914433696532	0.1784522102630777
+Geography	Europe and Northern America	Zeta-crassviridae	87610	0.024702021114128444	0.035899327712201674
+Geography	Europe and Northern America	Epsilon-crassviridae	87610	0.0045088215037736136	0.0065526484659675158
+Geography	Europe and Northern America	Unclassified	87610	66.070222291745367	96.019534236118545
+Disease	Healthy control	Peduoviridae	37025	0.57661470941137771	0.89261154738684778
+Disease	Healthy control	Winoviridae	37025	1.4582883270918878	2.2574606213401309
+Disease	Healthy control	Quimbyviridae	37025	0.12994639447008086	0.20115971783600126
+Disease	Healthy control	Flandersviridae	37025	0.41370929068679002	0.64043057539274806
+Disease	Healthy control	Autographiviridae	37025	0.075490325356423402	0.11686059170762472
+Disease	Healthy control	Orlajensenviridae	37025	0.085359633869690088	0.13213848628762612
+Disease	Healthy control	Delta-crassviridae	37025	0.027126445719411418	0.041992301433702181
+Disease	Healthy control	Gratiaviridae	37025	0.082095434963712077	0.12708543857849322
+Disease	Healthy control	Zeta-crassviridae	37025	0.019417836556524144	0.030059214329300477
+Disease	Healthy control	Epsilon-crassviridae	37025	0.0018656328491446208	0.002888038402680843
+Disease	Healthy control	Unclassified	37025	61.728702365982379	95.557313467304482
+Disease	Ulcerative colitis	Peduoviridae	2326	0.47808972992263526	0.73160739898360783
+Disease	Ulcerative colitis	Winoviridae	2326	1.4687133760977853	2.2475311760267553
+Disease	Ulcerative colitis	Quimbyviridae	2326	0.13758898240124534	0.21054858793905809
+Disease	Ulcerative colitis	Flandersviridae	2326	0.2007206364112897	0.30715719986488993
+Disease	Ulcerative colitis	Autographiviridae	2326	0.062633908575224356	0.095846925949051767
+Disease	Ulcerative colitis	Orlajensenviridae	2326	0.19652166845840335	0.30073163614712545
+Disease	Ulcerative colitis	Delta-crassviridae	2326	0.035402733721111447	0.054175817453353176
+Disease	Ulcerative colitis	Gratiaviridae	2326	0.059652388057644626	0.091284388135834685
+Disease	Ulcerative colitis	Zeta-crassviridae	2326	0	0
+Disease	Ulcerative colitis	Epsilon-crassviridae	2326	0.055527032412998646	0.084971471283280281
+Disease	Ulcerative colitis	Unclassified	2326	62.653002858003973	95.87614539821692
+Disease	Crohn's disease	Peduoviridae	2321	0.46024876560126604	0.67635234339775674
+Disease	Crohn's disease	Winoviridae	2321	1.44536418187502	2.1240153685089256
+Disease	Crohn's disease	Quimbyviridae	2321	0.044308258315038741	0.065112601234464135
+Disease	Crohn's disease	Flandersviridae	2321	0.14911938678364206	0.2191363763146513
+Disease	Crohn's disease	Autographiviridae	2321	0.031426815828845614	0.046182851796682745
+Disease	Crohn's disease	Orlajensenviridae	2321	0.090685450176984525	0.13326557575696249
+Disease	Crohn's disease	Delta-crassviridae	2321	0.061777970809957949	0.090784980755108255
+Disease	Crohn's disease	Gratiaviridae	2321	0.060335848311128017	0.088665729158037665
+Disease	Crohn's disease	Zeta-crassviridae	2321	0	0
+Disease	Crohn's disease	Epsilon-crassviridae	2321	0.00673523783507085	0.0098976775899447898
+Disease	Crohn's disease	Unclassified	2321	65.69866681371424	96.546586495487659
+Disease	Colorectal cancer	Peduoviridae	1171	0.4593583408645503	0.68958442861495572
+Disease	Colorectal cancer	Winoviridae	1171	1.8350791591454156	2.7548036050479427
+Disease	Colorectal cancer	Quimbyviridae	1171	0.13365374188284226	0.20063974250487626
+Disease	Colorectal cancer	Flandersviridae	1171	0.90943194215794154	1.3652306933555685
+Disease	Colorectal cancer	Autographiviridae	1171	0.142889998644609	0.21450512444094089
+Disease	Colorectal cancer	Orlajensenviridae	1171	0.049852245748315281	0.074837723279005605
+Disease	Colorectal cancer	Delta-crassviridae	1171	0.011496881775969798	0.017259010983483064
+Disease	Colorectal cancer	Gratiaviridae	1171	0.24041671595392566	0.36091131683501376
+Disease	Colorectal cancer	Zeta-crassviridae	1171	0	0
+Disease	Colorectal cancer	Epsilon-crassviridae	1171	0	0
+Disease	Colorectal cancer	Unclassified	1171	62.831613542660854	94.322228354937863
+Disease	Colorectal adenoma	Peduoviridae	393	0.4348793802729517	0.66455011768853223
+Disease	Colorectal adenoma	Winoviridae	393	1.5049979588323783	2.2998252297805348
+Disease	Colorectal adenoma	Quimbyviridae	393	0.068729166927491675	0.10502676843779564
+Disease	Colorectal adenoma	Flandersviridae	393	0.80077561455160962	1.2236853551400204
+Disease	Colorectal adenoma	Autographiviridae	393	0.1663133711594928	0.25414764505009974
+Disease	Colorectal adenoma	Orlajensenviridae	393	0.026229687577770357	0.04008224523269005
+Disease	Colorectal adenoma	Delta-crassviridae	393	0.060977885126841581	0.093181839782806503
+Disease	Colorectal adenoma	Gratiaviridae	393	0.21931896230785092	0.33514682191077949
+Disease	Colorectal adenoma	Zeta-crassviridae	393	0	0
+Disease	Colorectal adenoma	Epsilon-crassviridae	393	0	0
+Disease	Colorectal adenoma	Unclassified	393	62.157444402852917	94.984353976976692
+Disease	Irritable bowel syndrome	Peduoviridae	216	0.14557199139071897	0.20331049420532751
+Disease	Irritable bowel syndrome	Winoviridae	216	2.8854987193074852	4.0299797031467062
+Disease	Irritable bowel syndrome	Quimbyviridae	216	0.020204258901067411	0.028217913507847324
+Disease	Irritable bowel syndrome	Flandersviridae	216	0.4856248863849516	0.67823923205343539
+Disease	Irritable bowel syndrome	Autographiviridae	216	0.071169848588858609	0.09939808441778103
+Disease	Irritable bowel syndrome	Orlajensenviridae	216	0.0028355757087196666	0.0039602556315182242
+Disease	Irritable bowel syndrome	Delta-crassviridae	216	0	0
+Disease	Irritable bowel syndrome	Gratiaviridae	216	0.16944098422654058	0.23664669221480059
+Disease	Irritable bowel syndrome	Zeta-crassviridae	216	0.05648387052736481	0.078887178239703801
+Disease	Irritable bowel syndrome	Epsilon-crassviridae	216	0	0
+Disease	Irritable bowel syndrome	Unclassified	216	67.763994977170668	94.641360446582937
+Sex	Female	Peduoviridae	29724	0.65395838556452301	1.0229317286774997
+Sex	Female	Winoviridae	29724	1.4238431174548907	2.2271972248607037
+Sex	Female	Quimbyviridae	29724	0.079173727354737017	0.12384475767354673
+Sex	Female	Flandersviridae	29724	0.41514346189510248	0.64937376521127188
+Sex	Female	Autographiviridae	29724	0.050323223034832464	0.07871635667949628
+Sex	Female	Orlajensenviridae	29724	0.098253010555948969	0.15368886484880015
+Sex	Female	Delta-crassviridae	29724	0.029683230524364182	0.046430964084678311
+Sex	Female	Gratiaviridae	29724	0.10419882045890634	0.16298939181913574
+Sex	Female	Zeta-crassviridae	29724	0.012613859477336731	0.019730792303104486
+Sex	Female	Epsilon-crassviridae	29724	0.0014493675604906266	0.0022671229498218365
+Sex	Female	Unclassified	29724	61.061177127134194	95.512829030891922
+Sex	Male	Peduoviridae	26337	0.79319782039776188	1.2213663594978208
+Sex	Male	Winoviridae	26337	1.2582522158263552	1.937457326097108
+Sex	Male	Quimbyviridae	26337	0.12221955669577607	0.18819372820023791
+Sex	Male	Flandersviridae	26337	0.3222820699178412	0.4962500757624202
+Sex	Male	Autographiviridae	26337	0.091293792473718216	0.14057422258480198
+Sex	Male	Orlajensenviridae	26337	0.099185162878243444	0.15272535827197592
+Sex	Male	Delta-crassviridae	26337	0.037054499637047128	0.057056535155402544
+Sex	Male	Gratiaviridae	26337	0.10445630597761409	0.16084186677983081
+Sex	Male	Zeta-crassviridae	26337	0.01252017788419176	0.019278575519801777
+Sex	Male	Epsilon-crassviridae	26337	0.0067857076177041198	0.010448635632276248
+Sex	Male	Unclassified	26337	62.096232935547853	95.61580731649822
+Age	Neonate	Peduoviridae	6498	2.5186318106221726	3.9310684012849082
+Age	Neonate	Winoviridae	6498	0.1304183893680787	0.2035563940823405
+Age	Neonate	Quimbyviridae	6498	0.056700233816506754	0.088497451894913925
+Age	Neonate	Flandersviridae	6498	0.020977746666269122	0.032741965976185783
+Age	Neonate	Autographiviridae	6498	0.084351397870793321	0.13165525559377989
+Age	Neonate	Orlajensenviridae	6498	0.23524711990668085	0.36717257189330516
+Age	Neonate	Delta-crassviridae	6498	0.0056000965437992796	0.0087406037177129164
+Age	Neonate	Gratiaviridae	6498	0.0051397365488245316	0.0080220760544679002
+Age	Neonate	Zeta-crassviridae	6498	0	0
+Age	Neonate	Epsilon-crassviridae	6498	0	0
+Age	Neonate	Unclassified	6498	61.012838988462399	95.228545279502285
+Age	Infant	Peduoviridae	23353	1.5131262074270793	2.1560807122181025
+Age	Infant	Winoviridae	23353	0.48389631764981378	0.68951255491912256
+Age	Infant	Quimbyviridae	23353	0.064183978843228559	0.091456904346803439
+Age	Infant	Flandersviridae	23353	0.098225620939615677	0.13996345163677176
+Age	Infant	Autographiviridae	23353	0.1002649594585725	0.14286934172368188
+Age	Infant	Orlajensenviridae	23353	0.3827543733426701	0.54539358173203012
+Age	Infant	Delta-crassviridae	23353	0.01192493455341186	0.016992053444632161
+Age	Infant	Gratiaviridae	23353	0.033237570090068308	0.047360810645166992
+Age	Infant	Zeta-crassviridae	23353	0	0
+Age	Infant	Epsilon-crassviridae	23353	0	0
+Age	Infant	Unclassified	23353	67.491864888022462	96.170370589333814
+Age	Child	Peduoviridae	6838	0.39326094959514274	0.60851398353523045
+Age	Child	Winoviridae	6838	1.3140971518513527	2.0333737520813933
+Age	Child	Quimbyviridae	6838	0.064386703002625653	0.099629035558102208
+Age	Child	Flandersviridae	6838	0.22054118581384025	0.34125533097380523
+Age	Child	Autographiviridae	6838	0.051421500938922275	0.079567275642083393
+Age	Child	Orlajensenviridae	6838	0.10965994137936221	0.16968277127869638
+Age	Child	Delta-crassviridae	6838	0.010845588912914147	0.016781967596775672
+Age	Child	Gratiaviridae	6838	0.11662184969884368	0.18045530938311807
+Age	Child	Zeta-crassviridae	6838	0	0
+Age	Child	Epsilon-crassviridae	6838	0.0032396061421745247	0.0050128181826578407
+Age	Child	Unclassified	6838	62.342369653077192	96.465727755768057
+Age	Adolescent	Peduoviridae	1874	0.3785097890107384	0.63218855407092267
+Age	Adolescent	Winoviridae	1874	1.9526260251683762	3.2612837483508987
+Age	Adolescent	Quimbyviridae	1874	0.040989325159826333	0.068460533802464862
+Age	Adolescent	Flandersviridae	1874	0.29733338891221361	0.49660740797402958
+Age	Adolescent	Autographiviridae	1874	0.04715321872850077	0.0787554933405306
+Age	Adolescent	Orlajensenviridae	1874	0.045841112627854785	0.076564008515995485
+Age	Adolescent	Delta-crassviridae	1874	0.036251784710780069	0.060547874914136622
+Age	Adolescent	Gratiaviridae	1874	0.10422930143116005	0.17408419353116925
+Age	Adolescent	Zeta-crassviridae	1874	0	0
+Age	Adolescent	Epsilon-crassviridae	1874	0.012073919499974439	0.020165908339139439
+Age	Adolescent	Unclassified	1874	56.957918743965024	95.131342277160485
+Age	Adult	Peduoviridae	60167	0.31599418166611659	0.4777490601049052
+Age	Adult	Winoviridae	60167	1.530209927557393	2.3135120741754132
+Age	Adult	Quimbyviridae	60167	0.091214802256568597	0.13790692542489683
+Age	Adult	Flandersviridae	60167	0.56726529927849023	0.85764384056532894
+Age	Adult	Autographiviridae	60167	0.076713941354294976	0.11598319053128044
+Age	Adult	Orlajensenviridae	60167	0.050698357231282146	0.076650438271993498
+Age	Adult	Delta-crassviridae	60167	0.051321021944677844	0.077591840040902041
+Age	Adult	Gratiaviridae	60167	0.13895938695437396	0.21009157877581458
+Age	Adult	Zeta-crassviridae	60167	0.035204289859034413	0.053225082509858704
+Age	Adult	Epsilon-crassviridae	60167	0.0039788605379031099	0.0060156072249463758
+Age	Adult	Unclassified	60167	63.280732622993916	95.673630362374823
+Age	Elderly	Peduoviridae	6706	0.3470621127213262	0.49570402099238842
+Age	Elderly	Winoviridae	6706	1.7266981780172983	2.4662191536034257
+Age	Elderly	Quimbyviridae	6706	0.12855888167894194	0.18361887468167978
+Age	Elderly	Flandersviridae	6706	0.55606346527711126	0.79421776552761647
+Age	Elderly	Autographiviridae	6706	0.080240877454318849	0.11460693675313757
+Age	Elderly	Orlajensenviridae	6706	0.039095657788489981	0.055839787919051705
+Age	Elderly	Delta-crassviridae	6706	0.037443211771339885	0.0534796221010332
+Age	Elderly	Gratiaviridae	6706	0.12507946957234939	0.17864927843735445
+Age	Elderly	Zeta-crassviridae	6706	0.017966242194527891	0.025660935525686778
+Age	Elderly	Epsilon-crassviridae	6706	0.0034325806596719926	0.0049027075356576537
+Age	Elderly	Unclassified	6706	66.952339041349589	95.627100916922714

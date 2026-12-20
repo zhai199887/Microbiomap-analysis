@@ -1,0 +1,22 @@
+region1	region2	freq
+Central and Southern Asia	Australia/New Zealand	41
+Eastern and South-Eastern Asia	Australia/New Zealand	25
+Europe and Northern America	Australia/New Zealand	7
+Latin America and the Caribbean	Australia/New Zealand	29
+Northern Africa and Western Asia	Australia/New Zealand	18
+Sub-Saharan Africa	Australia/New Zealand	34
+Eastern and South-Eastern Asia	Central and Southern Asia	38
+Europe and Northern America	Central and Southern Asia	44
+Latin America and the Caribbean	Central and Southern Asia	34
+Northern Africa and Western Asia	Central and Southern Asia	37
+Sub-Saharan Africa	Central and Southern Asia	26
+Europe and Northern America	Eastern and South-Eastern Asia	30
+Latin America and the Caribbean	Eastern and South-Eastern Asia	23
+Northern Africa and Western Asia	Eastern and South-Eastern Asia	16
+Sub-Saharan Africa	Eastern and South-Eastern Asia	32
+Northern Africa and Western Asia	Latin America and the Caribbean	17
+Sub-Saharan Africa	Latin America and the Caribbean	20
+Europe and Northern America	Latin America and the Caribbean	25
+Sub-Saharan Africa	Northern Africa and Western Asia	23
+Europe and Northern America	Northern Africa and Western Asia	15
+Europe and Northern America	Sub-Saharan Africa	36
