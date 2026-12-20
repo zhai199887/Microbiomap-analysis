@@ -1,0 +1,37 @@
+{
+  "releases": {
+    "UHGG": "UHGG v2.0.2",
+    "CGF": "Yan et al. Cell 2024, PRJNA833221",
+    "UHGV": "UHGV v1.0, Zenodo 17402089"
+  },
+  "ksize": 31,
+  "scaled": 1000,
+  "seed": 42,
+  "reference_counts": {
+    "Bacteria:included": 4716,
+    "Archaea:included": 28,
+    "Fungi:included": 193,
+    "Viruses:included": 98077,
+    "Viruses:empty_at_scale": 204,
+    "Viruses:indistinguishable_signature": 73
+  },
+  "manifest_sha256": "c299f8e8016a14baf5a56a885a975772ae97189f108e7bd555512d37836cb28f",
+  "zip_sha256": "92d1c4565f46ed8734dfeab5042fefb1321543cc414d44d366b6335c3a401c0c",
+  "index_name": "joint_k31_s1000.rocksdb",
+  "index_files": {
+    "000025.sst": "6125a80437b7d141b55d658bf68e9cbb97c77b1a393d44dbc244cb1ff6db9e91",
+    "000026.sst": "7086a13c4b7ff34fb743dd026c41e74435ab0daae3a51fcdf84e0a9a4b5e9ad7",
+    "000027.sst": "7b735aa94146f6e4f5cd90251a9a6f9fa1446c921d462f3e850896b615c3f23b",
+    "000028.sst": "64b85f2f2cff9ab8449dd3f5064e8912c27028be38418ae6e3f37d58a0c08e88",
+    "000029.sst": "43674a70a7cb95aea582bb10f5993cf140e44168fe87d92a298ee40959f7ec96",
+    "000031.sst": "d2eade759d825a829fa82e41ae03741ec12c15228b26a5de7bf045ae19a5ec0f",
+    "000033.sst": "6b1507b553272f7c43ab20bffa919334b8ed33f8563a1e7d01ce6deaa5869933",
+    "000035.sst": "0343ef5a699bc40062b815b036cbcedae822ac54b1533c5a77c8f370c7177b8f",
+    "CURRENT": "9c283f6e81028b9eb0760d918ee4bc0aa256ed3b926393c1734c760c4bd724fd",
+    "IDENTITY": "c1ce1118b829239ec0839302aaba5fb35f293415f0e8f681066aff1c31e59845",
+    "MANIFEST-000005": "59e14902a2c38d3c3fb5fec906167fe8d64bedbdeff4d9fb0f63f98c6a9d3f44"
+  },
+  "index_bytes": 441163857,
+  "sourmash": "4.9.4",
+  "branchwater": "0.9.15"
+}

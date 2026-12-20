@@ -1,0 +1,11 @@
+filename	access	source	sha256
+20241128-index-accessions.txt	direct	https://branchwater-api.sourmash.bio/metadata/accessions	846a09d0ccab0f35e63645e4536922265396a00809d18508c0e217766a358e28
+20241128-metadata.parquet	direct	https://farm.cse.ucdavis.edu/~irber/branchwater/20241128-metadata.parquet	f2cb63f59fc2e8365f020b891915f700bf390fec78ccbb5e54746f1fd7c98321
+catalog_runs.parquet	archive	https://github.com/OlmLab/microbiome_repo-data/releases/download/data-v1.34.2/data_package_v1.34.2.zip	f1efc2cafe178413a6e9e05ea03b6e886fb45a214fd5c22c11c2906649ccdaf9
+catalog_sample_metadata_wide.parquet	archive	https://github.com/OlmLab/microbiome_repo-data/releases/download/data-v1.34.2/data_package_v1.34.2.zip	271be661a5ad1cd57ee6951c5cd987a97b55315b750bccac562115ca27987586
+catalog_studies.parquet	archive	https://github.com/OlmLab/microbiome_repo-data/releases/download/data-v1.34.2/data_package_v1.34.2.zip	6b054a3b3493ba7a14480ac12d5a757c7c98e6a6f7939d6c356892a76a02fa00
+ena_experiment_designs.parquet	frozen	https://www.ebi.ac.uk/ena/browser/api/xml/	53581dfa06fc9655a73e1d3d41a9abfa73eef071ba7455b04a1b98674ffb79a4
+ena_run_annotations.parquet	frozen	https://www.ebi.ac.uk/ena/portal/api/filereport	825f8d51b09b89a8ed87d7b81b08cc16f7a331e1df75e1090a5c93020d33ebc4
+geography_adjudications.tsv	frozen	Study adjudications with source URLs in the table	beda8cfb75c88f0a03153c92ba857388cf5570d8cf44017f9c99101c4ccae513
+index_only_runs.tsv	frozen	Study audit of index-only accessions against ENA and NCBI SRA	cac798f749652783431d559f4a86295dc5ea435fc0373b91e5f7754293363875
+registry_studies.parquet	archive	https://github.com/OlmLab/microbiome_repo-data/releases/download/data-v1.34.2/data_package_v1.34.2.zip	517fada6ce3d2542328cac959436ea69478e836099ffe1870bd7651b7a354b27

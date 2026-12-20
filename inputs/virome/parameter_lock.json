@@ -1,0 +1,21 @@
+{
+  "scope": "locked_joint_reference",
+  "parameter_status": "validated",
+  "reference_lock_sha256": "1b7a225ae9d19a8d79a95984d33ec81002d531d812cfd7cdc6133245e05b1bfc",
+  "threshold_bp": 5000,
+  "thresholds_bp": [
+    3000,
+    5000,
+    10000,
+    25000,
+    50000
+  ],
+  "comparisons_sha256": "fda53da647b335e14644aa81b9305bb6dff79413a42736555d3ca75980215f0c",
+  "validation_scope": "reference-covered controls and two exact-Run bulk comparison sets",
+  "human_bulk_comparison_sha256": "fc6b252e408eb6baa018160ff6a2d2adcb921dccb1bca73d220b8ed11bf1cca3",
+  "output_value": "fraction of query hash multiplicity assigned uniquely",
+  "viral_min_reference_containment_pct": 75,
+  "viral_containment_field": "f_match_orig",
+  "viral_calibration_sha256": "db494d48e8788a6cdce6800b46a3d4ab545d66c1979eb7ccb17b0b08577dab77",
+  "viral_holdout_sha256": "60a9dc7aca915e824cb2df3d258e582733053e8aed2886ecffce2a1035374563"
+}

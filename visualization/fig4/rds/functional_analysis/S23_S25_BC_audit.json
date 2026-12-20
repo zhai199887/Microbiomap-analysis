@@ -1,0 +1,9 @@
+{
+  "B": "PHROGs only, not final. Each genome with >=1 category protein counted once; fixed total group denominator. Reference row order and sampled colorbar retained; fixed 0-100 scale.",
+  "B_inputs": {
+    "E:\\Virus\\visualization\\fig4\\rds\\inputs\\functional_analysis\\07_PHROGs_annotation\\pharokka_proteins_summary_output.tsv": "108ed62d61baa9925d03b12f3e39ffe4cd75a8d125c2c2462bccf82aff662f51",
+    "E:\\Virus\\visualization\\fig4\\rds\\inputs\\functional_analysis\\04_protein_QC_chimaera\\retained_protein_coordinates.tsv": "02e5a36892712800d4ccdf757e2d6a98d5dc79a43db3698ad2e76fc281072d33"
+  },
+  "C_complete": true,
+  "C": "Native DefenseFinder 1.3.0 -A on frozen 2134 DNA genomes. Mean of per-genome system counts/Mb including zero-hit genomes. ED8a source totals verified against all 18876 genomes, contrary to its legend; our cohort follows legend."
+}

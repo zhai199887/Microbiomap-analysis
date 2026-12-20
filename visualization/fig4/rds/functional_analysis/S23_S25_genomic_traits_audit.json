@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "genomic_traits_2134.tsv": "2802bdb1f6aa07b38da54a2b71015c1a3f2ccab85273411f00c94a158217f9d8",
+    "group_membership_2134.tsv": "e5b56f560e5acab56566666f0846a85b56719eb2566bba6240fc9c0182ce3148"
+  },
+  "seed": 20261209,
+  "bootstrap_B": 5000,
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.8"
+  },
+  "methods": "Zhu et al. Fig 3a: genome-level two-sided Mann-Whitney U, BH within each 10-trait comparison; rank-biserial = 2U/(n1*n2)-1, percentile bootstrap within groups. Asymptotic tie and continuity correction; seed, KDE bandwidth and rendering study-specific. No tRNA NA imputation; all reported tRNA records including pseudogene flags per upstream trait file. No phylogenetic correction; descriptive clade comparisons. All data from uploaded tables; original RDS and existing figures unchanged."
+}
