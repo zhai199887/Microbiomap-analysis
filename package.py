@@ -62,7 +62,7 @@ with ZipFile(ARCHIVE, "x", compression=ZIP_DEFLATED, compresslevel=4, allowZip64
         archive.write(path, "Microbiomap-analysis/" + name)
         files.extend(write_branch_copy(path))
 
-assert len(EXPECTED) == 259 and ARCHIVE.stat().st_size < 2 * 1024**3
+assert len(EXPECTED) == 260 and ARCHIVE.stat().st_size < 2 * 1024**3
 assert all(f.stat().st_size < 100 * 1024**2 for f in files)
 with ZipFile(ARCHIVE) as archive:
     assert len(archive.namelist()) == len(EXPECTED)
