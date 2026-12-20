@@ -1,9 +1,11 @@
 """Restore the versioned data files used by the figure scripts."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
+import shutil
 import tempfile
 import time
 from urllib.error import URLError
@@ -29,7 +31,21 @@ def download(archive, expected):
     if archive.is_file():
         verify(archive, expected["bytes"], expected["sha256"])
         return
-    part = archive.with_suffix(".zip.part")
+    part = archive.with_name(archive.name + ".part")
+    if "volumes" in expected:
+        volumes = expected["volumes"]
+        paths = [archive.with_name(f"{archive.name}.{i:03d}") for i in range(1, len(volumes) + 1)]
+        if [p.name for p in paths] != [v["name"] for v in volumes]:
+            raise ValueError(f"Unexpected volume order for {archive.name}")
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            list(pool.map(download, paths, volumes))
+        with part.open("wb") as out:
+            for path in paths:
+                with path.open("rb") as source:
+                    shutil.copyfileobj(source, out, length=1024 * 1024)
+        verify(part, expected["bytes"], expected["sha256"])
+        part.replace(archive)
+        return
     for attempt in range(3):
         try:
             with urlopen(f"{RELEASE}/{archive.name}", timeout=120) as response, part.open("wb") as out:

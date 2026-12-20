@@ -44,7 +44,7 @@ The release contains the original input tables, saved R objects and reference ou
 python download_data.py --all
 ```
 
-For offline use, copy the release ZIP files into `archives/` and run the same command. The [manifest](release-files.json) lists each file path, byte count and SHA-256 checksum. If a file differs, the downloader stops and reports its path. Keep local edits in a separate copy.
+For offline use, copy the release archives and all numbered volumes (`.zip.001`, `.zip.002`, etc.) into `archives/` and run the same command. The downloader joins the volumes in order and checks the complete archive. The [manifest](release-files.json) lists each path, byte count and SHA-256 checksum. If a file differs, the downloader stops and reports its path. Keep local edits in a separate copy.
 
 The figure scripts start with the supplied matrices and saved statistical results. Figure 3 reads the verified rank-specific estimates in Tables S9–S13. Figure 4 reads archived annotation results for panels G and H. The launcher stops if a required saved result is missing or incompatible. The [processing scripts](pipeline/) and [input notes](inputs/README.md) document the upstream work. Rebuilding the cohort and viral reference index from raw data requires additional source files, including the cohort eligibility module and original reference sketches.
 
