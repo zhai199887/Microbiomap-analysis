@@ -1,19 +1,25 @@
-name: Synchronize released sample tables
+name: Publish the four-directory project
 on:
   push:
     branches: [package-v1.1]
 permissions:
   contents: write
 jobs:
-  metadata:
+  archive:
     if: github.repository == 'zhai199887/Microbiomap-analysis' && github.actor == 'zhai199887'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Verify all members and replace the two metadata copies
+      - name: Assemble and verify all 260 project files
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 -u refresh.py
+        run: |
+          set -eu
+          gh release download v1.1.0 --pattern Microbiomap-analysis-complete.zip --dir old
+          python3 -u four_folders.py
+          gh release create v1.2.0 --target 23b516e9816ab08dc79cd280b6b62ffe8069ebc2 --draft --title "Gut Virome Atlas" --notes "The complete project includes all 85 RDS files, the abundance matrices and the tables used for Figures 1–7. Extract the archive and run pipeline/Run_Figures.cmd."
+          gh release upload v1.2.0 Microbiomap-analysis-complete.zip
+          gh release edit v1.2.0 --draft=false --latest
