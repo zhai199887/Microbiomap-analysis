@@ -1,0 +1,906 @@
+{
+  "bacteria-full.zip": {
+    "bytes": 51710028,
+    "files": {
+      "tables/matrices/bacteria.csv": [
+        3770560672,
+        "cf92f17d4d9e45372e93cee8c74a62cd6ccd3f861c627bee0ede993f167a096e"
+      ]
+    },
+    "sha256": "7392ab2d2b76c93749a71e758f7d4d58c51c34fab45de7d3518833d2c78c15e1"
+  },
+  "cohort.zip": {
+    "bytes": 66537495,
+    "files": {
+      "inputs/cohort/catalog_runs.parquet": [
+        43349270,
+        "f1efc2cafe178413a6e9e05ea03b6e886fb45a214fd5c22c11c2906649ccdaf9"
+      ],
+      "inputs/cohort/catalog_sample_metadata_wide.parquet": [
+        31123932,
+        "271be661a5ad1cd57ee6951c5cd987a97b55315b750bccac562115ca27987586"
+      ],
+      "inputs/cohort/catalog_studies.parquet": [
+        6416260,
+        "6b054a3b3493ba7a14480ac12d5a757c7c98e6a6f7939d6c356892a76a02fa00"
+      ],
+      "inputs/cohort/registry_studies.parquet": [
+        9323114,
+        "517fada6ce3d2542328cac959436ea69478e836099ffe1870bd7651b7a354b27"
+      ]
+    },
+    "sha256": "1b6cfe212d2f8b908a3d83d9f65448d9dd2679bb25f09d76ffcbcf7bc1b47227"
+  },
+  "fig1-inputs.zip": {
+    "bytes": 34921856,
+    "files": {
+      "visualization/fig1/rds/rank_abundances.rds": [
+        8336636,
+        "77a95464ba021b042315165422a451efa7e8553d1fa9e34208ccf0f783fbf827"
+      ],
+      "visualization/fig1/rds/rank_statistics.rds": [
+        1225,
+        "6fdde1cdce52cb9147a62fa73c5b16be697a09901646053310c192e88046f7e4"
+      ],
+      "visualization/fig1/rds/specimen_diversity.rds": [
+        1439923,
+        "9cc55c4a3af4ff19c0c3df35d19721d5c08c9432896a23a7dd120d55f24759d4"
+      ],
+      "visualization/fig1/rds/viral_profiles.rds": [
+        25866872,
+        "08b703997addecdebe4040e8d35dcdaed1a2cd4d0255f99fda990f9e5b95f1d7"
+      ],
+      "visualization/fig1/rds/votu_accumulation.rds": [
+        4124,
+        "06fed9e6bd9aa6f7d1b9e9a879eeff9c28e72453b46ce3ed61e5e94ddf789d41"
+      ]
+    },
+    "sha256": "13598dd86eac24c33c9c0cc4128dcb07021c06879a5757f6d9d01298f669a232"
+  },
+  "fig2-inputs.zip": {
+    "bytes": 29261995,
+    "files": {
+      "visualization/fig2/rds/alpha_summary.rds": [
+        729,
+        "69b5ab7d26a7c070df953371184f4fe6bc01660ad3d32001efb2b2a645a66070"
+      ],
+      "visualization/fig2/rds/cartogram.rds": [
+        978233,
+        "186cffb83950a547cc1bd715a896586b038c6ab8456a6ac5f692e31f32594685"
+      ],
+      "visualization/fig2/rds/db_bootstrap_results.rds": [
+        1865187,
+        "de5c59110c1128a520061968bc7f1511c6d99e838dc588fee660af6720301f79"
+      ],
+      "visualization/fig2/rds/nmds.rds": [
+        7770068,
+        "a581ed1c5a61b9780335b07e60a7963955f689ea1617321d00770e1d07a40cd1"
+      ],
+      "visualization/fig2/rds/pcoa_points.rds": [
+        8111356,
+        "edfaa73e2d718bef08bf09dd6f7c0d23c7bc899c129c4f5340452ff58cb833b4"
+      ],
+      "visualization/fig2/rds/points.annotated.rds": [
+        7774539,
+        "c11a4ce745bba29386832ac5e34c38cc73da6b29ee41cdedf96b97abfb2216f0"
+      ],
+      "visualization/fig2/rds/regional_shannon_resampling.rds": [
+        52525,
+        "5e6b46edde28867487ab17e0893a16e984ac70d0c05093bde0b1cb82896f7526"
+      ],
+      "visualization/fig2/rds/regional_votu_gain.rds": [
+        474765,
+        "f126ad540414a793b2c9908644c3036643892a6f9b04e3d64496a9a835aa1a73"
+      ],
+      "visualization/fig2/rds/regional_wilcoxon.rds": [
+        608,
+        "d5349ba372e806b2393200de130f5481cbbc60381ef119350cd14b039af2cf62"
+      ],
+      "visualization/fig2/rds/simpson.rds": [
+        1281845,
+        "3397500381d593f36e4919ac9d481c491fdc625c7decd5f4ff7a0015b558522a"
+      ],
+      "visualization/fig2/rds/specimen_regions.rds": [
+        1443484,
+        "985e61e46b9b388c413d0e67bad8122838322f5086fbc7e0d65aed0551e93f74"
+      ]
+    },
+    "sha256": "e62cd6f117b37ff46a754ce887ebcacefff0bbbf9355804b3944db965b9e96c2"
+  },
+  "fig3-inputs.zip": {
+    "bytes": 67866316,
+    "files": {
+      "visualization/fig3/rds/UHGV_vOTU-009184_LMM.rds": [
+        5700,
+        "aee2ecf314c59e26c181be24791653a7ed65681a7c5f715247ff7a22a8b10ae9"
+      ],
+      "visualization/fig3/rds/differential_abundance.rds": [
+        450970,
+        "3d612a3044b42d63960acacf4f2c044faa835f39b37689a220e775a85fb72141"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_LMM_ANOVA.tsv": [
+        228313,
+        "edcd4fcd632c5e0fd2c086d753ed2b6b729f9bd8660613d5ba5585b242165051"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_LMM_coefficients.tsv": [
+        1079810,
+        "b130831bd7b8d9ea3e473259c33590c524e8e4e00bf1774a794bc623ec3e2a7f"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_LMM_diagnostics.tsv": [
+        25327,
+        "a2afacf299306a30c21943736f73d4761cf08474c2ca48212a80c33d8359a15d"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_LMM_raw_directional.tsv": [
+        431030,
+        "01f880b8b2e9af73abb0a5d1afa265b2426f73762dd67a3abd626865007a924f"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_model_cohort.tsv": [
+        285,
+        "f7bb5048bc5ccbb0e9dde8ad8869faaf8990506ecec8e0061f0d2660df44137e"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_model_specimens.tsv": [
+        5881103,
+        "28bc77c84fd16f464da92b8903bf8f1d466f1a3bf06432ebbc628387c7b25e2d"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_pairwise_counts.tsv": [
+        1251,
+        "25e8eff56b8cfe0598f2405a4c66880d4a9d989dbf10b9aadda865ba4af71039"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_regional_mean_abundance.tsv": [
+        28645,
+        "9fded168206e4a995562e92ea7443cf1dde3c534d4c5cd7307cc62bc027f6b9a"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_regional_top10.tsv": [
+        5249,
+        "6cd7803f956ee50cc9a2576eb177bcb5399ff035241212eaa6037b287ef7a969"
+      ],
+      "visualization/fig3/rds/legacy_exports/Figure3_votu_filter.tsv": [
+        4172787,
+        "a6c0ec2ee5f7acb90f5f8f518546bc665006df06d7a3ac57bd3fa1cf066304ca"
+      ],
+      "visualization/fig3/rds/regional_variance_scores.rds": [
+        442238,
+        "5a39bbcb02debf0c50fbd0a226c99fb26d062560664314afe00494b6b513db12"
+      ],
+      "visualization/fig3/rds/regional_votu_filter.rds": [
+        604287,
+        "63c9df51fe5009fa99b3566416e763111d3bacec18eb6cbb6dfd0015fef2a722"
+      ],
+      "visualization/fig3/rds/scaled_votu_for_diffAbundance.rds": [
+        65139505,
+        "82c436cb3e7bb9da6513a400041015fa804d3fcf9f7e1a7d9ac494c35e09da63"
+      ]
+    },
+    "sha256": "cbb4464aa8319b0820544aaca8647fc84c365bb115d4460de66033b212609e54"
+  },
+  "fig4-inputs.zip": {
+    "bytes": 53299416,
+    "files": {
+      "visualization/fig4/rds/diversity_group_statistics.rds": [
+        44159,
+        "8bf98e88e68c53274b2032dea33e2595372bf803ec20551b0b603e46b9640e6a"
+      ],
+      "visualization/fig4/rds/family_composition.rds": [
+        31815,
+        "a3f3fa1ee33c4de28c44642bec963a290b23dd3c2e8c0a1d8daa62eb9dbf357d"
+      ],
+      "visualization/fig4/rds/functional_analysis/ADS_group_density.tsv": [
+        2746,
+        "f69d354363761d40f1d7df7e4b6150329bb9b62e352e63ad138e6e43ac69019f"
+      ],
+      "visualization/fig4/rds/functional_analysis/ADS_per_genome.tsv": [
+        206286,
+        "ca52680cd9aa48902de44e03e82e665f62ce634155b1192023d08c26f569bd7e"
+      ],
+      "visualization/fig4/rds/functional_analysis/ADS_systems_audit.tsv": [
+        35953,
+        "39127998b1b65f9fd5e5a8e36ad87821d34d9e94f5e43a543e4839707d5c2675"
+      ],
+      "visualization/fig4/rds/functional_analysis/PHROGs_only_group_prevalence.tsv": [
+        4582,
+        "53709eba93805380907967905d7e4611a6a43e4815d77417af716a838f80e219"
+      ],
+      "visualization/fig4/rds/functional_analysis/PHROGs_only_per_genome.tsv": [
+        144917,
+        "5baf86a9cec81d8fe9cbc640b09fe384015cffa6afcc158d345d292ba793da12"
+      ],
+      "visualization/fig4/rds/functional_analysis/S23_S25_genomic_traits_statistics.tsv": [
+        11799,
+        "31e7aff506fca7dda8c881988209d68fc96e22abe63e773da387a58ba7bc1599"
+      ],
+      "visualization/fig4/rds/functional_analysis/functional_BC_s23_s25.rds": [
+        1409541,
+        "5773f5264dd71354740d7252bcc998b62a49295e6fcdef99e729160fa7d2fbdb"
+      ],
+      "visualization/fig4/rds/functional_analysis/functional_G.rds": [
+        100417,
+        "1f0f3249b1627720dcf6ea6d5cad063cb246ce0dc4a15d00a446ee7767a7f296"
+      ],
+      "visualization/fig4/rds/functional_analysis/functional_H.rds": [
+        79009,
+        "4700a14eefad9e422de659b8973dc233b089b25ec35911de286c256bfc67421a"
+      ],
+      "visualization/fig4/rds/functional_analysis/genomic_traits_s23_s24.rds": [
+        210854,
+        "a612652ffb1ea6158e9b187805a3af52b1a962319503db30450613fdfd169db0"
+      ],
+      "visualization/fig4/rds/functional_analysis/genomic_traits_s23_s25.rds": [
+        213369,
+        "17e6f1ff9c2450b846c1b98362764481ec08e2d5703ace9d154667490ffa8e36"
+      ],
+      "visualization/fig4/rds/inputs/UHGV_6258_taxonomy.tsv.gz": [
+        92202,
+        "4dd0bc46a921bd915d05a56376384d0e4ec73152216ecf91b803b26c50cc97cb"
+      ],
+      "visualization/fig4/rds/inputs/UHGV_6258_vOTUs.nwk": [
+        271428,
+        "658eeb96702fc72c19cf14cef4b4d332f6a24ce336770b79c9e8eb1bceaed6e4"
+      ],
+      "visualization/fig4/rds/inputs/figure4_reference.rds": [
+        944432,
+        "3946d0df97d2471486ca670fed20db73df02812621bada339633e68a839c359e"
+      ],
+      "visualization/fig4/rds/inputs/functional_analysis/06_genomic_traits/genomic_traits_2134.tsv": [
+        556150,
+        "2802bdb1f6aa07b38da54a2b71015c1a3f2ccab85273411f00c94a158217f9d8"
+      ],
+      "visualization/fig4/rds/inputs/functional_analysis/06_genomic_traits/group_membership_2134.tsv": [
+        127539,
+        "e5b56f560e5acab56566666f0846a85b56719eb2566bba6240fc9c0182ce3148"
+      ],
+      "visualization/fig4/rds/inputs/functional_analysis/11_DefenseFinder_1_3_0/UHGV_2134_complete_genomes_defense_finder_systems.tsv": [
+        29710,
+        "e0ae15c9b52585a8f9c2f86a21ca725522ff84be80ffd586f49fb49d599a14e3"
+      ],
+      "visualization/fig4/rds/inputs/samples.csv": [
+        53535999,
+        "5cf97a430b60dafcc7a932ced24a4a8dc64d384694272b46703caac09d3f8dd5"
+      ],
+      "visualization/fig4/rds/inputs/specimen_regions.rds": [
+        1443484,
+        "985e61e46b9b388c413d0e67bad8122838322f5086fbc7e0d65aed0551e93f74"
+      ],
+      "visualization/fig4/rds/inputs/viral_profiles.rds": [
+        25866872,
+        "08b703997addecdebe4040e8d35dcdaed1a2cd4d0255f99fda990f9e5b95f1d7"
+      ],
+      "visualization/fig4/rds/phylogenetic_structure_s22.rds": [
+        12789947,
+        "066e2faec15bc082f3edab6631ab9bb7cc628774fad109ba28e86e9941615b52"
+      ],
+      "visualization/fig4/rds/specimen_and_group_data.rds": [
+        4183458,
+        "5372dd247665c6a901c929de4de246842d39efc4a86c3dc9bec35731cd76058d"
+      ],
+      "visualization/fig4/rds/tree_display_selection.rds": [
+        378983,
+        "97f6ddce9790f599cd7a197b8c8ab3b1ac58c1fbe8739ca947ced59cb27cde3a"
+      ]
+    },
+    "sha256": "f2ea8e864ff23aa85308ce2b4d21d363496a86235935989a3b705a3c3a1c648e"
+  },
+  "fig5-inputs.zip": {
+    "bytes": 132979112,
+    "files": {
+      "visualization/fig5/rds/age_bacteria_by_subset.rds": [
+        6174,
+        "696b096386058ea863b92d724057c25d458ea1b679c8943c36345666c470a71f"
+      ],
+      "visualization/fig5/rds/age_bacterial_genus_LMM.rds": [
+        673426,
+        "06342e7698532f9d6e1a20a38bebdcd96a7130dadc4a9cc1a6ccc10136403ea5"
+      ],
+      "visualization/fig5/rds/age_bacterial_genus_inputs.rds": [
+        105509956,
+        "73e269f71d13aad64e94d90c4ba3f1e25e9770b3f131c6f1d9973139740ffbc1"
+      ],
+      "visualization/fig5/rds/age_host_comparisons.rds": [
+        76849,
+        "39d84a3613b59267aed10e77c2e80546c29d32cc4b0aca0d5cc62b9b4a4e7dc4"
+      ],
+      "visualization/fig5/rds/age_host_summary.rds": [
+        120459,
+        "bcd0039c8b370ba18058547ba1d839b48508cd940fc136cfd256e78cbd737014"
+      ],
+      "visualization/fig5/rds/age_profiles_by_stage.rds": [
+        388722,
+        "0571e2bcdb49f001b92227fc06d8d827a539edfd8110070f898e33c19b946a89"
+      ],
+      "visualization/fig5/rds/age_shannon_resampling.rds": [
+        44480,
+        "93aa17829f307d7d3ecf6121dbea3260592a1bf1322a2000fb2a7792080b506e"
+      ],
+      "visualization/fig5/rds/age_subset_metrics.rds": [
+        9626,
+        "157a1bbb6ff4eb4a722beab5f1b10deb38b35d8957b3666daf821433c2ac54ac"
+      ],
+      "visualization/fig5/rds/age_temporal_subsets.rds": [
+        377967,
+        "23682c414af1f21a50b8a129da3fa53064bba0381ba5729b8094ca1755a61701"
+      ],
+      "visualization/fig5/rds/age_temporal_tsne.rds": [
+        86849,
+        "2e94aaf8fe1572eef6b06696081d5160fcea58e82b1c60c1b6cfca6833b2bc03"
+      ],
+      "visualization/fig5/rds/age_viral_genus_LMM.rds": [
+        307552,
+        "f6947f10094e6e70f948b472861239836b33f8b7e800778da0aa281ca89c0a06"
+      ],
+      "visualization/fig5/rds/age_viral_genus_inputs.rds": [
+        11607351,
+        "5cf1d3e10693bc638db33f62b8777ba37228ef2e44965f0e5d9c55224ef2e6b6"
+      ],
+      "visualization/fig5/rds/age_wilcoxon.rds": [
+        589,
+        "76cec970f8a0b7568bccb2bce3ad91185501728781d1c55560be4cd49b1572f2"
+      ],
+      "visualization/fig5/rds/inputs/votus_metadata_extended.tsv.zst": [
+        14048300,
+        "945aa366c67fba8bb2625720eb8c3d393d88697a0a9b3935534878e3f050ef0c"
+      ],
+      "visualization/fig5/rds/specimen_ages.rds": [
+        406741,
+        "aef18d60f5b5912f4dc8f84f00ca17e841fe1fa58dff27b09eeebcb067d9af2f"
+      ]
+    },
+    "sha256": "fc4d90de9aa2395a321d2105b7fadada387c8c771696291eb881f2e4df76c7cd"
+  },
+  "fig6-inputs.zip": {
+    "bytes": 60609098,
+    "files": {
+      "visualization/fig6/rds/bray_curtis_density.rds": [
+        34493,
+        "130b2378bb30504601c6ddc5d83f44aab6d51efa703800e8642290295b9b7f2c"
+      ],
+      "visualization/fig6/rds/clade_functions.rds": [
+        66396,
+        "d8e8f9fc625da7ad7b4602edae86b20c4f780af3bcb59719189b8fdb1d0ee47b"
+      ],
+      "visualization/fig6/rds/genus_functions.rds": [
+        131599,
+        "85c1b9ca4ed82776c74efea3f14fd851adc802d01c276fb17566e2251b0b8246"
+      ],
+      "visualization/fig6/rds/group_composition.rds": [
+        102079,
+        "dc361ff1050729936f03dbb871b37e6fec71e8c406f7bddb278fea9ef95c1c73"
+      ],
+      "visualization/fig6/rds/inputs/bray_counts.rds": [
+        16744,
+        "c553fe13ce7eab32ff97f2b17c4f98a074080c7171282038bd3e9e9f9af8f390"
+      ],
+      "visualization/fig6/rds/inputs/clade_reference.rds": [
+        87734,
+        "0f6d55cec50f6b83df802ff0a8b91399641839b00131990d6d748b193321e5dc"
+      ],
+      "visualization/fig6/rds/inputs/composition_inputs.rds": [
+        688464,
+        "ea28ca4037dde942bbb5e39f389cbfbcd0f3ba20e2b068d84350dc23f80904e3"
+      ],
+      "visualization/fig6/rds/inputs/composition_reference.rds": [
+        239440,
+        "4347c1cb264ba9906819603d1b5a80c5ff06f51dd243cb89a8b3dbfc6ca738ff"
+      ],
+      "visualization/fig6/rds/inputs/gtdb_species.rds": [
+        10279,
+        "5dd4feaea04ae71ea9d867a008b450cefedad7fef53f908b1abf71e5ad957800"
+      ],
+      "visualization/fig6/rds/inputs/gtdb_subtree.rds": [
+        9018,
+        "500aa9840230afa50b1d3b1192d8eb9892072335aa90ceb2dc21eec536adc0c3"
+      ],
+      "visualization/fig6/rds/inputs/locations84.rds": [
+        161871,
+        "c6d12a92cdc4e0f9685b08fdd3da6186088bca65ff03d320f16c98780a743da6"
+      ],
+      "visualization/fig6/rds/inputs/paired_profiles.rds": [
+        58893064,
+        "654620d1aea531652d90dcf41595356d54e3d4fbe46154fbd6b69aaef824cb5c"
+      ],
+      "visualization/fig6/rds/inputs/participant_index.rds": [
+        441590,
+        "6c863e6419bcc1b75aea3de308003c4daf8b5bc1a937dffab8a6fb0e62b3dd36"
+      ],
+      "visualization/fig6/rds/inputs/viral_tree.rds": [
+        145697,
+        "5408d52ebd176fec844fe11f2ebe799b93974d5f697eb4cb89ad984665320cb5"
+      ],
+      "visualization/fig6/rds/project_tests.rds": [
+        124181,
+        "f05135c5f7f17d28ebd1ea780c6a826d8950e755d1ec5ff9957b8599554a1600"
+      ],
+      "visualization/fig6/rds/resolution.rds": [
+        4402,
+        "d1c8faeeb0073463b52b03fae59678b504d259d89b6b210159c522855396c778"
+      ],
+      "visualization/fig6/rds/shared_ko_profiles.rds": [
+        194833,
+        "193417a905ce4839141d9f3b5b0126bcff0b1178e2fa849721fa1f1e2dea10b0"
+      ],
+      "visualization/fig6/rds/viral_ko_breadth.rds": [
+        5024,
+        "2d634d33a1c6ecc3c8c4d46f916e4f8d0f9db208fc3559bd1435cea003710a92"
+      ],
+      "visualization/fig6/rds/viral_tree_functions.rds": [
+        474611,
+        "a91dc8ea29c432d8efbaae5d463c03284fd4951a4e2dd1cac1957e6503726abc"
+      ]
+    },
+    "sha256": "0310133d01db6ce284eba50336150fbadcab80b016dc02bfb439a5f32020c753"
+  },
+  "fig7-cohort.zip": {
+    "bytes": 178642674,
+    "files": {
+      "visualization/fig7/rds/cohort.rds": [
+        335967564,
+        "fd14888859b5822f8f8c22cfdf61a5964465d273a772d1b724519f5a0deab1f9"
+      ]
+    },
+    "sha256": "6951de3d7aa7a002ffc56f3b34394dd3a103824248048c2c60f8adb24657281e"
+  },
+  "fig7-geographic-ordination.zip": {
+    "bytes": 69997584,
+    "files": {
+      "visualization/fig7/rds/geographic_ordination.rds": [
+        76052165,
+        "98b50ead89bfca0bcbab17c22b992ab922eb4b5bd3d6dc98b72ad2f8dbe62646"
+      ]
+    },
+    "sha256": "7182542f97dd97335bc8fe1226b1020ffb24dbbf9c7fd456f12965d0e21a7fd8"
+  },
+  "fig7-inputs.zip": {
+    "bytes": 1304861,
+    "files": {
+      "visualization/fig7/rds/bmi.rds": [
+        83739,
+        "615d905e3346b5db199ee2e17b996991247a43a9e66c42a16109e9f504eb6c5b"
+      ],
+      "visualization/fig7/rds/coordinate_sensitivity.rds": [
+        1732594,
+        "e35a949355609b825afddf19592d0e21a1cb1c4953817b5411b9e4b69986aaf7"
+      ],
+      "visualization/fig7/rds/coordinates.rds": [
+        325281,
+        "b2e80624e4f9834843c51fa6a9e5355c1492d4d9290eee5c89df8e850e3323c0"
+      ],
+      "visualization/fig7/rds/diversity_associations.rds": [
+        4560,
+        "28dddec5bed377caa71d3aabc544f02192847a24b2f5eb89822433ef24864ab7"
+      ],
+      "visualization/fig7/rds/diversity_tables.rds": [
+        18368,
+        "396a2057acf8c5fc658698a6b2455033033a75b53bc30d7412a765cea6621d20"
+      ],
+      "visualization/fig7/rds/ena_locations.rds": [
+        79781,
+        "1bae6b04740178c0b7208367a0efd67fb2fe077d29855c2802e5e63b372d1cea"
+      ],
+      "visualization/fig7/rds/inputs/population_metadata.rds": [
+        4996,
+        "ef6697dbf1f6ce910bdbef6e95739152e46473600661dfcfb6656e46bff61173"
+      ],
+      "visualization/fig7/rds/location_sources.rds": [
+        367547,
+        "d87dfb8bb147357017e95434047519391423ab8699b3c1fbb3265f06ca0bedaf"
+      ],
+      "visualization/fig7/rds/models.rds": [
+        1732602,
+        "ea0e991924775cef15710f716fc8cd9eee6255d97b98dd4d87a93e3d4a548cd7"
+      ],
+      "visualization/fig7/rds/phylogeny.rds": [
+        333855,
+        "fecc314fe839b4d9e5189d9e023dee80f27a4f2d0bbe5be8c94cc0b2fd005ab1"
+      ],
+      "visualization/fig7/rds/population_tests.rds": [
+        38967,
+        "221cda12174857e1b5939c54ed3962cc47e7bb04bb6768f98380f9d4a69f5031"
+      ],
+      "visualization/fig7/rds/shdi_2022.rds": [
+        4179,
+        "7b14e8c9782d56ad18cb0324d3554457b4629f592ae6aceee5c61407b48b0c5b"
+      ],
+      "visualization/fig7/rds/supplementary_results.rds": [
+        1414259,
+        "55b5ea16f09df8ddef6a3730120e0587710ec1ce6203b027480c5d355af53630"
+      ],
+      "visualization/fig7/rds/variance_partitioning.rds": [
+        8269,
+        "ce66441dc89138d8be9ed72ac5e2a10727751e37188aaa9e36ebb5e314984d77"
+      ]
+    },
+    "sha256": "11b32a8d8c11355c991a74770189cc712358b7dc1cf5edb26d45ec08bf353eeb"
+  },
+  "fig7-ordination.zip": {
+    "bytes": 152500568,
+    "files": {
+      "visualization/fig7/rds/ordination.rds": [
+        165607485,
+        "903a790afaeefe6425add465fb502600aef54a765c6d613aa302749401ed3a5e"
+      ]
+    },
+    "sha256": "6f96bcc26132d8379df42dc45c4f174e1f8eda0d9890a77b827c74b119e16d33"
+  },
+  "fig7-supplement-distances.zip": {
+    "bytes": 303107310,
+    "files": {
+      "visualization/fig7/rds/supplement_distances.rds": [
+        327629410,
+        "a2521ac52f08054a01938d8ccbde96868cbe93492c5f404e37757e7ad70f16bb"
+      ]
+    },
+    "sha256": "abe6357f73e40d9b6ce48d5e49dd64d9d592d434bccc483308e699420570acbf"
+  },
+  "figure-matrices.zip": {
+    "bytes": 63016361,
+    "files": {
+      "tables/matrices/archaea.csv": [
+        25565367,
+        "81105cf59fe5aaea6c0b84a06b2be6bc976d368482783279865d2d7468da2854"
+      ],
+      "tables/matrices/bacteria_filtered.csv": [
+        96961676,
+        "946129fbeb5477b59640efecfaee7f067d766387431ec4578643a4c260674e19"
+      ],
+      "tables/matrices/samples.csv": [
+        53535999,
+        "5cf97a430b60dafcc7a932ced24a4a8dc64d384694272b46703caac09d3f8dd5"
+      ],
+      "tables/matrices/screening_flow.tsv": [
+        716,
+        "86b204169b7cd8ff21b45186aef988443a3c2a6699441dbe0781e775284d79aa"
+      ],
+      "tables/matrices/viruses_filtered.csv": [
+        1948407905,
+        "a203cbc901f6fd770c9d16f2c11768a810e1c0c34a29ed0d8d28b188015829b9"
+      ],
+      "tables/matrices/votu_taxonomy_7033.csv": [
+        1494383,
+        "2423ff06369bf94c5ad350c66f5674ba96f964552d25511faa425334b66a1797"
+      ]
+    },
+    "sha256": "18b53c3b9e63b8a15053d2ab01d22d8c3275b4329761eee492c38360d149c85f"
+  },
+  "figures-and-tables.zip": {
+    "bytes": 61015629,
+    "files": {
+      "visualization/fig1/Figure1.pdf": [
+        74572,
+        "3d4d4dd3ee2bd5ba87ef310ebe9a3dbee66e03c0ca7b17e455bcdcaa9ed6ccf4"
+      ],
+      "visualization/fig1/Figure1.png": [
+        587342,
+        "ef8cf6dd568dc28bf1524651b989a8ea96eb40775375d5b95af606e55e6acd62"
+      ],
+      "visualization/fig1/Figure1.svg": [
+        129989,
+        "2b7b9f5d740c45df93fc284189005a56149f310905d1cf93eb271158edb9195c"
+      ],
+      "visualization/fig1/Supplementary_Figure_1.pdf": [
+        177236,
+        "9fd906d2d80d2999eabeb542fd213d1783fad8e69538de711c865bf9b958e48d"
+      ],
+      "visualization/fig1/Supplementary_Figure_2.pdf": [
+        5607,
+        "f4b902415340cb75502333292c85cc6f873626783f561af657c0f60595b4a5b7"
+      ],
+      "visualization/fig1/Supplementary_Figure_3.pdf": [
+        142098,
+        "98861334910cb8caa07413a2f2787f4f056a189533c8927ea652487d8b4a9467"
+      ],
+      "visualization/fig1/Supplementary_Table_2.tsv": [
+        7305,
+        "d2ac9aba2c8b7a78b8e90ea755b58839d3f21a3536d3bfa1850af73f9ada1b3d"
+      ],
+      "visualization/fig2/Figure2.pdf": [
+        6306767,
+        "72c4a77c26bbcc146c7396e6a7410f17556d520d1364fb5fd563f853464736a2"
+      ],
+      "visualization/fig2/Figure2.svg": [
+        22771434,
+        "1af315855db5540e707e727b652c3c88e105be2319555592eae062e5e975f235"
+      ],
+      "visualization/fig2/Supplementary_Figure_10.pdf": [
+        5804623,
+        "33ae4965982b6b092971d7f30fee9dc07187716bedc3d27bd10a2f5ee0f7fe7b"
+      ],
+      "visualization/fig2/Supplementary_Figure_11.pdf": [
+        5610139,
+        "cb6193ede795def8f3ed95435b2f48f604c33f4c775f0e4f31f9a663ef5d1b22"
+      ],
+      "visualization/fig2/Supplementary_Figure_12.pdf": [
+        5703326,
+        "9ddff7bd9612f61cc92cdd5e2f90fcfaabf776e610fcdcf9429e0d7e401c0281"
+      ],
+      "visualization/fig2/Supplementary_Figure_13.pdf": [
+        109816,
+        "3c9c5575d4ef1524b6fbc5179a220c2d5b76ae492c7cf92b746fa11bc6b82582"
+      ],
+      "visualization/fig2/Supplementary_Figure_14.pdf": [
+        10224,
+        "86d000770ffba1f1544864965c9d16c23a1c83390daef422bf0523d4a11109f4"
+      ],
+      "visualization/fig2/Supplementary_Figure_15.pdf": [
+        4848,
+        "3e6cda20eb6062deb9e81917973784410e6aee200d6fe5381f67bcb5201a38ac"
+      ],
+      "visualization/fig2/Supplementary_Figure_4.pdf": [
+        6631,
+        "41c0bd119bceef04ee60c3fb2a4793240851f99a1afcce85dc3cde3212b177a6"
+      ],
+      "visualization/fig2/Supplementary_Figure_5.pdf": [
+        5385,
+        "df75f20d6e0fa87d697834c3c03ef26dac6b11e0b1d67d83e4959fade29cda59"
+      ],
+      "visualization/fig2/Supplementary_Figure_6.pdf": [
+        5046,
+        "8dd22aaf6460499e06fc9a01ebfedece7421e32d22683fb437d8925f564b56d7"
+      ],
+      "visualization/fig2/Supplementary_Figure_7.pdf": [
+        5761837,
+        "9955451e1f9450e60b5151499aede51d15cbd8ae69dd45535c3285c0d0074afa"
+      ],
+      "visualization/fig2/Supplementary_Figure_8.pdf": [
+        5748963,
+        "af619aa7285ca7b7b70f72b7f3a9c3548caf542ab4e676ddd4bf318f15ce2980"
+      ],
+      "visualization/fig2/Supplementary_Figure_9.pdf": [
+        5632462,
+        "ef22b5837591b404841d764d9c73f5320cd20b1596bbbd2ac2bfdaa7266f153e"
+      ],
+      "visualization/fig2/Supplementary_Table_3.tsv": [
+        1064,
+        "3eb603334fa4cdd902fa78c52ac7881339060296dba9b53af19256f8d9826f63"
+      ],
+      "visualization/fig2/Supplementary_Table_4.tsv": [
+        707,
+        "e2d892094f93a8c02e5e688a67617001a19833eb4ec3e272f91de8afd4393744"
+      ],
+      "visualization/fig2/Supplementary_Table_5.tsv": [
+        6111146,
+        "71181ae1158f87d96735b9e310022fdc41123ba2debafcc8b53365c6a88ba2c2"
+      ],
+      "visualization/fig2/Supplementary_Table_6.tsv": [
+        4086,
+        "8ae7ce523e7a8a9c806addebcd1bcfc5f6ea3ead55520e04465ed18887795e60"
+      ],
+      "visualization/fig3/Figure3.pdf": [
+        142350,
+        "b9f3d383204bbe6ab2e7a2b5f3731b461736842c79a5f9f8b54e788404ebd994"
+      ],
+      "visualization/fig3/Supplementary_Figure_16.pdf": [
+        133371,
+        "64cd3cf639aaf52ff7676997533ac1c4ba5be476b73f4915052024bbff01da2b"
+      ],
+      "visualization/fig3/Supplementary_Figure_17.pdf": [
+        133758,
+        "f140d937d9b4374c066e794af3db612694695e58b46ae9393389eb1662f238df"
+      ],
+      "visualization/fig3/Supplementary_Figure_18.pdf": [
+        130601,
+        "c0f8f2f1a58d778deffcb225a53cc45d5345af5089b38dcc450f4f9d942869ad"
+      ],
+      "visualization/fig3/Supplementary_Figure_19.pdf": [
+        136336,
+        "07ba73cbfdbd3e700e8930d6a916e9d8ef19bdd5c357936c84329fc06a649370"
+      ],
+      "visualization/fig3/Supplementary_Figure_20.pdf": [
+        141794,
+        "d2f5d58a1cb46cfa2782719156588ab0e068c2a34dfffbc03ba17953198c240e"
+      ],
+      "visualization/fig4/Figure4.pdf": [
+        3092178,
+        "235af1d37816f0c7502e812b108b646e6134e56a8ff4984a314ceeafbe112912"
+      ],
+      "visualization/fig4/Supplementary_Figure_21.pdf": [
+        302436,
+        "8aec9b5aace0f2f80fc640374c83b8f6ba563399595c2f204c8e41c8c1f3dada"
+      ],
+      "visualization/fig4/Supplementary_Figure_22.pdf": [
+        245390,
+        "5d388296e3a1ebc2f87658c59b5c0eb27ac56029a19b0b3907711db83127f396"
+      ],
+      "visualization/fig4/Supplementary_Figure_23.pdf": [
+        363301,
+        "5a44ae81634c6e1b3b7ae8b3e821dc59fb7d8c1d984fb69694a7977953b758f4"
+      ],
+      "visualization/fig4/Supplementary_Figure_24.pdf": [
+        456770,
+        "0cfbd8e0b1be4f7d321aa9f3e8d6fd92b39c42b2fab3fa182d185d2d9615a3e9"
+      ],
+      "visualization/fig4/Supplementary_Table_14.tsv": [
+        19277,
+        "a7ec416d440ca9f6509d50f1de1011e943c208fd1b5ba73b3c8f0d446797cd7e"
+      ],
+      "visualization/fig4/Supplementary_Table_15.tsv": [
+        6263,
+        "4028551317a7bc16d68d309ec738b74d28a103273cf9316b8603020af0eeec91"
+      ],
+      "visualization/fig4/Supplementary_Table_16.tsv": [
+        33812,
+        "7f5c8bc4c5619589914add0757bf6da302432f1dd5d937f41c423322c584e3b4"
+      ],
+      "visualization/fig4/Supplementary_Table_17.tsv": [
+        1726,
+        "bec9861f4b4fb886e2b43218ae95773190837d41e83b04306c1a8c5ab42f1db2"
+      ],
+      "visualization/fig4/Supplementary_Table_18.tsv": [
+        23650112,
+        "1c9ba83baa17b55fa4d3137d4e6638d6de53ef47131a90cd8d31887326f5b96e"
+      ],
+      "visualization/fig4/Supplementary_Table_19.tsv": [
+        6676,
+        "4fc2eddf9bac56fc6b836564ea71ac6e9de0782fdeefc7852bae769475c7129f"
+      ],
+      "visualization/fig4/Supplementary_Table_20.tsv": [
+        5897,
+        "fabf7aec96533d8680ad1dfa4f8ee5f7690fd7f09b3569d22d15d53fe4f79b30"
+      ],
+      "visualization/fig4/Supplementary_Table_21.tsv": [
+        8726,
+        "88588bf2514ed443ac1000612365ff42b14d43e3a774388ae7ab2978f05dd262"
+      ],
+      "visualization/fig5/Figure5.pdf": [
+        506031,
+        "9f9ae1a3e5049380cbd0f845195408052af247bab4ced324fff83c809b22a381"
+      ],
+      "visualization/fig5/Supplementary_Figure_25.pdf": [
+        97537,
+        "708cc0b48f09e51f881592a80d7442c5a6b6a627f63d10a6c14a78b3adaa8a06"
+      ],
+      "visualization/fig5/Supplementary_Figure_26.pdf": [
+        123227,
+        "6ca8665927624e1f1b626ec74451dd9c04d8856ee31df2bdda9505e356ebe109"
+      ],
+      "visualization/fig5/Supplementary_Figure_27.pdf": [
+        101345,
+        "8493949fc2f3daeaae33b0ae2e827bead3c76b21ae116ba47d735ee610e3f832"
+      ],
+      "visualization/fig5/Supplementary_Figure_28.pdf": [
+        443709,
+        "f75e2a5799269a8c937f9d816a9713895dfd784ce5a09da4dad36b98f2b60f61"
+      ],
+      "visualization/fig5/Supplementary_Table_22.tsv": [
+        805,
+        "4ec70350600a7a2abfcdd991f8a12c16fef946327e4e7b81f715447c306fce91"
+      ],
+      "visualization/fig5/Supplementary_Table_23.tsv": [
+        333,
+        "cddd4629efaee54479d9fbce7666ab5c80f980b69df35bd2b80f3a4495276682"
+      ],
+      "visualization/fig5/Supplementary_Table_24.tsv": [
+        1716,
+        "1fadd0829a635c4ab806157ced2487c61ed0e4865e8f8403c1f1b7cbfda7094b"
+      ],
+      "visualization/fig5/Supplementary_Table_25.tsv": [
+        437653,
+        "65c35fa2c89f9370510383441e1932e3de0934a3356091d8fcf5967f79631973"
+      ],
+      "visualization/fig5/Supplementary_Table_26.tsv": [
+        109526,
+        "8b2bd0b43a19c661bba3205a1355e371a3a913916d0e895cd6ab39f01cc55074"
+      ],
+      "visualization/fig5/Supplementary_Table_27.tsv": [
+        2141211,
+        "079a0e7e0e967bc42ad6ec95ef367a9942400b6620857eba4fa091b6afb36f10"
+      ],
+      "visualization/fig5/Supplementary_Table_28.tsv": [
+        5351,
+        "512f9e0260cb93d45887e448a5b6f9ac1fa2e13dfd727840cce350d8265bdba0"
+      ],
+      "visualization/fig5/Supplementary_Table_29.tsv": [
+        302213,
+        "e0fa4c4dac16a2bdd16b6351145746d1f8a4ace01d74616a08cd0abc33b5c3b2"
+      ],
+      "visualization/fig5/Supplementary_Table_30.tsv": [
+        143407,
+        "f81bc2da63cf25f8482b2632647c9011110935b065f14b6cf408c35cf9d773a4"
+      ],
+      "visualization/fig5/Supplementary_Table_31.tsv": [
+        1550,
+        "31bd0d5cce9f02822cf1ce52f02c45826c5f974ac591b309cf4b92cd37f174d1"
+      ],
+      "visualization/fig6/Figure6.pdf": [
+        73911,
+        "7df82308c699f035145d33ef67082c34c6c088d9340b73bb25175da15d07d08c"
+      ],
+      "visualization/fig6/Supplementary_Figure_29.pdf": [
+        127333,
+        "6426795f35f8eee28c53e7ce5ce95a2f9241b16b55d47383d8a631e8cb86d660"
+      ],
+      "visualization/fig6/Supplementary_Figure_30.pdf": [
+        97762,
+        "57b2c56eedd85553afa59a4bd90c03fd350a3458c881d04f56fa48eb9e74ce4f"
+      ],
+      "visualization/fig6/Supplementary_Figure_31.pdf": [
+        95427,
+        "3b5db9f5d327b5899b756f09fc47182288b764ee4520e49202e1124007fad4ba"
+      ],
+      "visualization/fig6/Supplementary_Figure_32.pdf": [
+        330144,
+        "6f74ad6db3d56659c188d4432f8565ac120621b7072a6da9dab47adafc8115f7"
+      ],
+      "visualization/fig6/Supplementary_Figure_33.pdf": [
+        282723,
+        "226bad50ea7ecd95defab3007ac223c8db38acb0c2af81587cb31a9242e15e8e"
+      ],
+      "visualization/fig6/Supplementary_Table_32.tsv": [
+        1937359,
+        "2718a693222bcf308629647aa624d32dfae73aec59ccdd51053b87330b3a9fa3"
+      ],
+      "visualization/fig6/Supplementary_Table_33.tsv": [
+        421835,
+        "f2bc50568d6161b0cf38ea8350351205f785002dbff1681686432124183d4bbc"
+      ],
+      "visualization/fig6/Supplementary_Table_34.tsv": [
+        1369159,
+        "f8ea0da4a59fb24a3743cc4022f8462bee15c9ede92b0941c9d2997080910c96"
+      ],
+      "visualization/fig6/Supplementary_Table_35.tsv": [
+        6776,
+        "9f2d02b7420341b5cf50c09b6e7250bb415e99018842b97cb7e92c3366a31c3d"
+      ],
+      "visualization/fig6/Supplementary_Table_36.tsv": [
+        1833,
+        "08ad27453ba11d211b3d84cdb412b0ed8da0a1dc14950005562ae13a420d4547"
+      ],
+      "visualization/fig6/Supplementary_Table_37.tsv": [
+        8076510,
+        "e65313eb7e5e2e20628640966166673b853fffa923e1445bbf54b34c62380539"
+      ],
+      "visualization/fig6/Supplementary_Table_38.tsv": [
+        180308,
+        "f534c15571c81e93461e4a6922a710eead90530f7ee37400f19b723a3e725a6f"
+      ],
+      "visualization/fig6/Supplementary_Table_39.tsv": [
+        106490,
+        "e5966e8331a00e74c01f5cc8b2494e0eaade3f21748f73d962bacd488a10745d"
+      ],
+      "visualization/fig7/Figure7.pdf": [
+        2359658,
+        "92146fc442bc3861e1fcd424dcb438541e9c4c6b6bd1151d4b3e13ed2386afe4"
+      ],
+      "visualization/fig7/Supplementary_Figure_34.pdf": [
+        1289172,
+        "c1a048b30b646c487590c0c073fda86b0c603dbc5e3fdfdf729f3795a9200fa4"
+      ],
+      "visualization/fig7/Supplementary_Table_40.xlsx": [
+        25792,
+        "6ab46d26034ca438cca3beb5f68eda488446d5b32b9c818e3269473af15135d7"
+      ]
+    },
+    "sha256": "047240150e4e164c333fa62c7eb4d83873f4797398b00bbd8f64628de4e1ff4c"
+  },
+  "sandpiper-1.zip": {
+    "bytes": 83075630,
+    "files": {
+      "inputs/sandpiper/catalog_sandpiper_sample_species_v1.35.0_part0.parquet": [
+        83615970,
+        "ca052985798e85908ee8d7496dba659bf99798146fede8b279c2d4ed8650eb6c"
+      ]
+    },
+    "sha256": "85b2e7141c798df11e7f93adbd3fc9f58eaf737d799f4c913ab062235a482d89"
+  },
+  "sandpiper-2.zip": {
+    "bytes": 82720800,
+    "files": {
+      "inputs/sandpiper/catalog_sandpiper_sample_species_v1.35.0_part1.parquet": [
+        83298494,
+        "527a8303aadcdcb1494fd19dda5dfd37a71d69515ed56987a0e1124d787cfe47"
+      ]
+    },
+    "sha256": "a161ae81d885444205f047903db6c60ecc672b34a30516338a58cca12a61ec1a"
+  },
+  "sandpiper-3.zip": {
+    "bytes": 64938692,
+    "files": {
+      "inputs/sandpiper/catalog_sandpiper_sample_species_v1.35.0_part2.parquet": [
+        40436125,
+        "b7e663725b135fefd365534dd4ce1818550d9ede7a0267d2c15122234775980c"
+      ],
+      "inputs/sandpiper/catalog_sandpiper_sample_summary.parquet": [
+        29462913,
+        "cc39bd63709d912f1f7618f202b0c33e6feaccccffacfd6cbebad0d7275d2542"
+      ]
+    },
+    "sha256": "2e62821bfb286b5b14e4d04f21201134564018d4f4342206abe8b0d084bb6a39"
+  }
+}
