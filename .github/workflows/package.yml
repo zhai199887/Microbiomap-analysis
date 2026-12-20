@@ -1,31 +1,19 @@
-name: Assemble figure data
+name: Synchronize released sample tables
 on:
   push:
     branches: [package-v1.1]
 permissions:
   contents: write
 jobs:
-  package:
+  metadata:
     if: github.repository == 'zhai199887/Microbiomap-analysis' && github.actor == 'zhai199887'
     runs-on: ubuntu-latest
-    timeout-minutes: 42
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          path: builder
           persist-credentials: false
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          path: project
-          ref: main
-      - name: Verify the source data and build the complete project
-        run: python3 -u builder/package.py
-      - name: Publish the project archive
-        working-directory: project
+      - name: Verify all members and replace the two metadata copies
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          gh release create v1.1.0 --draft --target "$(git rev-parse HEAD)" --title "Gut Virome Atlas" --notes "The complete project includes the input matrices, 85 RDS files, the reference figures and their associated tables. Extract Microbiomap-analysis-complete.zip and run Run_Figures.cmd."
-          gh release upload v1.1.0 ../Microbiomap-analysis-complete.zip
-          gh release edit v1.1.0 --draft=false --latest
+        run: python3 -u refresh.py
