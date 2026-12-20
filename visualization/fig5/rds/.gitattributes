@@ -1,0 +1,2 @@
+age_bacterial_genus_inputs.rds filter=lfs diff=lfs merge=lfs -text
+.gitattributes export-ignore
