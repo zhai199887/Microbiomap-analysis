@@ -2,7 +2,7 @@
 
 ## Code supplement
 
-[Code and data](https://github.com/zhai199887/Microbiomap-analysis/releases/download/v1.1.0/Microbiomap-analysis-complete.zip) for “Integration of 135,002 samples reveals ecological links between the human gut virome and bacterial communities”.
+[Code and data](https://github.com/zhai199887/Microbiomap-analysis/releases/download/v1.2.0/Microbiomap-analysis-complete.zip) for “Integration of 135,002 samples reveals ecological links between the human gut virome and bacterial communities”.
 
 ### Processing
 
@@ -24,7 +24,7 @@
 
 ### Visualization
 
-[Run_Figures.R](Run_Figures.R) runs the seven figure scripts in order. Each script reads the saved results in the corresponding rds directory.
+[Run_Figures.R](pipeline/Run_Figures.R) runs the seven figure scripts in order. Each script reads the saved results in the corresponding rds directory.
 
 * [Figure1.R](visualization/fig1/Figure1.R) generates Figure 1, Figures S2–S3 and Table S2.
   * Figure 1 uses samples.csv, viruses_filtered.csv, votu_taxonomy_7033.csv and screening_flow.tsv from [tables/matrices](tables/matrices/).

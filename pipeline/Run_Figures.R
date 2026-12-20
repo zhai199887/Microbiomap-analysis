@@ -129,8 +129,8 @@ run_figures <- function(root) {
 local({
   sources <- unlist(lapply(sys.frames(), function(frame) frame$ofile), use.names = FALSE)
   cli <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
-  candidates <- c(rev(sources), cli, "Run_Figures.R")
+  candidates <- c(rev(sources), cli, "Run_Figures.R", "pipeline/Run_Figures.R")
   scripts <- candidates[basename(candidates) == "Run_Figures.R" & file.exists(candidates)]
-  if (!length(scripts)) stop("Run Run_Figures.R from the project directory.")
-  run_figures(dirname(normalizePath(scripts[1], winslash = "/")))
+  if (!length(scripts)) stop("Open pipeline/Run_Figures.R or run it from the project directory.")
+  run_figures(dirname(dirname(normalizePath(scripts[1], winslash = "/"))))
 })
